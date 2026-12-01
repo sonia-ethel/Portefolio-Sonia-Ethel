@@ -162,7 +162,7 @@ const morphText = document.getElementById('morphText');
 if (morphText) {
   const words = [
     'Sonia-Ethel',
-    'Développeuse',
+    'Étudiante en IA',
     'Créative',
     'Data Analyst',
     'Curieuse',
@@ -280,29 +280,37 @@ if (cursorDot && cursorOutline) {
 const UNSPLASH_KEY = 'Qeg7hzYtJdN9akgYxRYtkLwXJWpvPAbxHHtdJOiK6zA';
 
 const projectImages = [
+    // === PROJETS IA / EDGE ===
+  { id: 'img-mln', query: 'data science machine learning' },
+  { id: 'img-vision', query: 'computer vision camera inspection' },
+  { id: 'img-vrt', query: 'server virtualization data center' },
+  { id: 'img-tdd', query: 'software testing code' },
+  { id: 'img-dvc', query: 'terminal command line' },
+    // === PROJETS PRÉCÉDENTS ===
   { id: 'img-python', query: 'python programming' },
   { id: 'img-biblio', query: 'library books' },
   { id: 'img-vue', query: 'dashboard interface' },
   { id: 'img-react', query: 'web application' },
   { id: 'img-angular', query: 'software architecture' },
   { id: 'img-docker', query: 'server container' },
-    // === NOUVEAUX PROJETS ===
-  { id: 'img-uxui', query: 'design interface' },
   { id: 'img-p2b', query: 'real estate rental' },
-  { id: 'img-dac', query: 'user friendly interface' },
 ];
 
 const fallbacks = {
+    // === FALLBACKS PROJETS IA / EDGE ===
+  'img-mln': 'https://images.unsplash.com/photo-1551434678-e076c223a692?w=400', // dashboard/scoring
+  'img-vision': 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=400', // python/vision
+  'img-vrt': 'https://images.unsplash.com/photo-1605745341112-85968b19335b?w=400', // serveurs
+  'img-tdd': 'https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400', // code/web
+  'img-dvc': 'https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=400', // architecture logicielle
+    // === FALLBACKS PROJETS PRÉCÉDENTS ===
   'img-python': 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=400',
   'img-biblio': 'https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400',
   'img-vue': 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400',
   'img-react': 'https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400',
   'img-angular': 'https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=400',
   'img-docker': 'https://images.unsplash.com/photo-1605745341112-85968b19335b?w=400',
-    // === NOUVEAUX FALLBACKS ===
-  'img-uxui': 'https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400', // design/interface
   'img-p2b': 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400', // maison/location
-  'img-dac': 'https://images.unsplash.com/photo-1551434678-e076c223a692?w=400', // dashboard/ui
 };
 
 async function loadUnsplashImages() {
