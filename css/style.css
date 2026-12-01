@@ -269,6 +269,14 @@ body.dark .hero::before {
   line-height: 1.7;
 }
 
+.card-edge {
+  margin-top: 0.6rem;
+  font-size: 0.78rem;
+  font-style: italic;
+  color: var(--card-color);
+  line-height: 1.5;
+}
+
 /* Ligne colorée en bas */
 .card-line {
   height: 3px;
