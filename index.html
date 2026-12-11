@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mon Portfolio</title>
+  <title data-i18n="meta.home.title">Mon Portfolio</title>
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="stylesheet" href="css/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,13 +16,17 @@
     <header>
   <nav>
     <div class="nav-logo">
-      <a href="index.html">MonPortfolio</a>
+      <a href="index.html" data-i18n="nav.logo">MonPortfolio</a>
     </div>
     <ul class="nav-links">
-      <li><a href="index.html" class="active">Accueil</a></li>
-      <li><a href="about.html">À propos</a></li>
-      <li><a href="portfolio.html">Portfolio</a></li>
-        <li><a href="portfolio.html#contact" class="nav-contact">Contacter</a></li>
+      <li><a href="index.html" class="active" data-i18n="nav.home">Accueil</a></li>
+      <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+      <li><a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+        <li><a href="portfolio.html#contact" class="nav-contact" data-i18n="nav.contact">Contacter</a></li>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn" data-lang="fr">FR</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+      </div>
       <button id="theme-toggle" class="theme-btn">🌙</button>
     </ul>
     <button class="burger-btn" id="burgerBtn">
@@ -34,19 +38,23 @@
 </header>
 <!-- MENU MOBILE -->
 <div class="mobile-menu" id="mobileMenu">
-  <a href="index.html" class="active">Accueil</a>
-  <a href="about.html">À propos</a>
-  <a href="portfolio.html">Portfolio</a>
+  <a href="index.html" class="active" data-i18n="nav.home">Accueil</a>
+  <a href="about.html" data-i18n="nav.about">À propos</a>
+  <a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" class="lang-btn" data-lang="fr">FR</button>
+    <button type="button" class="lang-btn" data-lang="en">EN</button>
+  </div>
 </div>
 <main>
   <section class="hero">
     <div class="hero-content">
-      <p class="hero-subtitle">Bonjour, je suis</p>
+      <p class="hero-subtitle" data-i18n="home.hero.subtitle">Bonjour, je suis</p>
         <h1 class="hero-title"><span id="morphText">Sonia-Ethel</span><em>.</em></h1>
-      <p class="hero-description">
+      <p class="hero-description" data-i18n="home.hero.description">
         Étudiante en Bachelor Informatique à l'ETNA, spécialisée en Intelligence Artificielle et Big Data. Je construis des pipelines de données et des modèles de machine learning, du nettoyage des données jusqu'à l'évaluation.
       </p>
-      <a href="portfolio.html" class="btn">Voir mes projets</a>
+      <a href="portfolio.html" class="btn" data-i18n="home.hero.cta">Voir mes projets</a>
     </div>
   </section>
   <div class="scroll-indicator">
@@ -57,19 +65,19 @@
   <div class="counters-grid">
     <div class="counter-item">
       <span class="counter-number" data-target="12">0</span>
-      <span class="counter-label">Projets réalisés</span>
+      <span class="counter-label" data-i18n="home.counters.projects">Projets réalisés</span>
     </div>
     <div class="counter-item">
       <span class="counter-number" data-target="16">0</span>
-      <span class="counter-label">Technologies maîtrisées</span>
+      <span class="counter-label" data-i18n="home.counters.technologies">Technologies maîtrisées</span>
     </div>
     <div class="counter-item">
       <span class="counter-number" data-target="3">0</span>
-      <span class="counter-label">Pays visités</span>
+      <span class="counter-label" data-i18n="home.counters.countries">Pays visités</span>
     </div>
     <div class="counter-item">
       <span class="counter-number" data-target="4">0</span>
-      <span class="counter-label">Langues parlées</span>
+      <span class="counter-label" data-i18n="home.counters.languages">Langues parlées</span>
     </div>
   </div>
 </section>
@@ -78,9 +86,9 @@
 <section class="quote-section reveal">
   <div class="quote-container">
     <div class="quote-mark">"</div>
-    <p class="quote-text" id="quoteText">Chargement...</p>
+    <p class="quote-text" id="quoteText" data-i18n="home.quote.loading">Chargement...</p>
     <p class="quote-author" id="quoteAuthor"></p>
-    <button class="quote-refresh" id="quoteRefresh">↻ Nouvelle citation</button>
+    <button class="quote-refresh" id="quoteRefresh" data-i18n="home.quote.refresh">↻ Nouvelle citation</button>
   </div>
 </section>
 
@@ -88,15 +96,15 @@
 <section class="preview-section reveal">
   <div class="preview-card reveal">
     <div class="preview-text">
-      <span class="section-label">À propos</span>
-      <h2 class="preview-title">Qui suis-<em>je</em> ?</h2>
-      <p class="preview-desc">
+      <span class="section-label" data-i18n="home.aboutPreview.label">À propos</span>
+      <h2 class="preview-title" data-i18n-html="home.aboutPreview.title">Qui suis-<em>je</em> ?</h2>
+      <p class="preview-desc" data-i18n="home.aboutPreview.description">
         Étudiante en Bachelor Informatique à l'ETNA, spécialisée en Intelligence Artificielle et Big Data.
         Je suis actuellement en alternance chez AI Group, où je développe des outils de chiffrage
         et d'automatisation des reporting. Je construis aussi mes propres pipelines de machine learning,
         de la donnée brute jusqu'au modèle évalué.
       </p>
-      <a href="about.html" class="btn">Découvrir mon parcours</a>
+      <a href="about.html" class="btn" data-i18n="home.aboutPreview.cta">Découvrir mon parcours</a>
     </div>
     <div class="preview-badges">
       <span class="badge">Python</span>
@@ -116,23 +124,23 @@
 <section class="preview-section preview-section--dark">
   <div class="preview-card">
     <div class="preview-text">
-      <span class="section-label">Portfolio</span>
-      <h2 class="preview-title">Mes <em>projets</em></h2>
-      <p class="preview-desc">
-        Des applications web, des projets data, des refontes UX/UI et de l'automatisation. 
+      <span class="section-label" data-i18n="home.portfolioPreview.label">Portfolio</span>
+      <h2 class="preview-title" data-i18n-html="home.portfolioPreview.title">Mes <em>projets</em></h2>
+      <p class="preview-desc" data-i18n="home.portfolioPreview.description">
+        Des applications web, des projets data, des refontes UX/UI et de l'automatisation.
         Découvre l'ensemble de mes réalisations, en groupe ou en individuel, durant ma formation.
       </p>
-      <a href="portfolio.html" class="btn">Voir mes projets</a>
+      <a href="portfolio.html" class="btn" data-i18n="home.portfolioPreview.cta">Voir mes projets</a>
     </div>
     <div class="preview-projects">
-      <div class="preview-project-item">🤖 Scoring client (Machine Learning)</div>
-      <div class="preview-project-item">🔍 Contrôle qualité (Vision par ordinateur)</div>
-      <div class="preview-project-item">🖥️ Virtualisation & conteneurs</div>
-      <div class="preview-project-item">✅ Tests automatisés (Jest)</div>
-      <div class="preview-project-item">⚙️ Réimplémentation de ls en C</div>
-      <div class="preview-project-item">🐍 Jeu interactif Python</div>
-      <div class="preview-project-item">🐳 Conteneurisation Docker</div>
-      <div class="preview-project-item">🏠 P2B – Plateforme de location</div>
+      <div class="preview-project-item" data-i18n="home.portfolioPreview.items.0">🤖 Scoring client (Machine Learning)</div>
+      <div class="preview-project-item" data-i18n="home.portfolioPreview.items.1">🔍 Contrôle qualité (Vision par ordinateur)</div>
+      <div class="preview-project-item" data-i18n="home.portfolioPreview.items.2">🖥️ Virtualisation & conteneurs</div>
+      <div class="preview-project-item" data-i18n="home.portfolioPreview.items.3">✅ Tests automatisés (Jest)</div>
+      <div class="preview-project-item" data-i18n="home.portfolioPreview.items.4">⚙️ Réimplémentation de ls en C</div>
+      <div class="preview-project-item" data-i18n="home.portfolioPreview.items.5">🐍 Jeu interactif Python</div>
+      <div class="preview-project-item" data-i18n="home.portfolioPreview.items.6">🐳 Conteneurisation Docker</div>
+      <div class="preview-project-item" data-i18n="home.portfolioPreview.items.7">🏠 P2B – Plateforme de location</div>
     </div>
   </div>
 </section>
@@ -141,24 +149,25 @@
   <div class="footer-content">
     <div class="footer-left">
       <span class="footer-logo">Sonia-Ethel<span class="footer-dot">.</span></span>
-      <p class="footer-tagline">Étudiante en IA & Big Data — ETNA 2026</p>
+      <p class="footer-tagline" data-i18n="footer.tagline">Étudiante en IA & Big Data — ETNA 2026</p>
     </div>
     <div class="footer-links">
-      <a href="index.html">Accueil</a>
-      <a href="about.html">À propos</a>
-      <a href="portfolio.html">Portfolio</a>
+      <a href="index.html" data-i18n="footer.home">Accueil</a>
+      <a href="about.html" data-i18n="footer.about">À propos</a>
+      <a href="portfolio.html" data-i18n="footer.portfolio">Portfolio</a>
     </div>
     <div class="footer-socials">
-      <a href="https://github.com/Sonia-Ethel" target="_blank">GitHub</a>
-      <a href="https://www.linkedin.com/in/sonia-ethelmontchon" target="_blank">LinkedIn</a>
+      <a href="https://github.com/Sonia-Ethel" target="_blank" data-i18n="footer.github">GitHub</a>
+      <a href="https://www.linkedin.com/in/sonia-ethelmontchon" target="_blank" data-i18n="footer.linkedin">LinkedIn</a>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2026 Sonia-Ethel Montchon — Tous droits réservés</p>
+    <p data-i18n="footer.copyright">© 2026 Sonia-Ethel Montchon — Tous droits réservés</p>
   </div>
 </footer>
-  <button class="scroll-top" id="scrollTop" title="Retour en haut">↑</button>
+  <button class="scroll-top" id="scrollTop" data-i18n-attr="title:common.scrollTop" title="Retour en haut">↑</button>
 
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>About Sonia-Ethel</title>
+  <title data-i18n="meta.about.title">About Sonia-Ethel</title>
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="stylesheet" href="css/style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,13 +15,17 @@
     <header>
   <nav>
     <div class="nav-logo">
-      <a href="index.html">MonPortfolio</a>
+      <a href="index.html" data-i18n="nav.logo">MonPortfolio</a>
     </div>
     <ul class="nav-links">
-        <li><a href="index.html">Accueil</a></li>
-        <li><a href="about.html" class="active">À propos</a></li>
-        <li><a href="portfolio.html">Portfolio</a></li>
-        <li><a href="portfolio.html#contact" class="nav-contact">Contacter</a></li>
+        <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="about.html" class="active" data-i18n="nav.about">À propos</a></li>
+        <li><a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a></li>
+        <li><a href="portfolio.html#contact" class="nav-contact" data-i18n="nav.contact">Contacter</a></li>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="fr">FR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
         <button id="theme-toggle" class="theme-btn">🌙</button>
     </ul>
     <button class="burger-btn" id="burgerBtn">
@@ -33,9 +37,13 @@
 </header>
 <!-- MENU MOBILE -->
 <div class="mobile-menu" id="mobileMenu">
-  <a href="index.html">Accueil</a>
-  <a href="about.html" class="active">À propos</a>
-  <a href="portfolio.html">Portfolio</a>
+  <a href="index.html" data-i18n="nav.home">Accueil</a>
+  <a href="about.html" class="active" data-i18n="nav.about">À propos</a>
+  <a href="portfolio.html" data-i18n="nav.portfolio">Portfolio</a>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" class="lang-btn" data-lang="fr">FR</button>
+    <button type="button" class="lang-btn" data-lang="en">EN</button>
+  </div>
 </div>
 <main>
 
@@ -45,10 +53,10 @@
       <img src="assets/photo.jpg" alt="Sonia-Ethel Montchon" />
     </div>
     <div class="about-text reveal-left">
-      <span class="section-label">À propos</span>
+      <span class="section-label" data-i18n="about.hero.label">À propos</span>
       <h1 class="about-title">Sonia-Ethel <em>Montchon</em></h1>
-      <p class="about-role">Étudiante en Intelligence Artificielle & Big Data — ETNA</p>
-      <p class="about-bio">
+      <p class="about-role" data-i18n="about.hero.role">Étudiante en Intelligence Artificielle & Big Data — ETNA</p>
+      <p class="about-bio" data-i18n="about.hero.bio">
         Étudiante en Bachelor Informatique à l'ETNA, spécialisée en Intelligence Artificielle et Big Data.
         Je suis actuellement en alternance chez AI Group, où je développe des outils de chiffrage et d'automatisation de reporting.
         Mes missions incluent également la conception d'un agent conversationnel.
@@ -64,14 +72,14 @@
 <!-- COMPÉTENCES -->
 <section class="skills">
   <div class="section-header">
-    <span class="section-label">Compétences</span>
-    <h2 class="section-title">Ce que je <em>maîtrise</em></h2>
+    <span class="section-label" data-i18n="about.skills.label">Compétences</span>
+    <h2 class="section-title" data-i18n-html="about.skills.title">Ce que je <em>maîtrise</em></h2>
   </div>
 
   <div class="skills-grid">
 
     <div class="skills-group reveal reveal-delay-1">
-      <h3 class="skills-group-title">Développement</h3>
+      <h3 class="skills-group-title" data-i18n="about.skills.groups.dev.title">Développement</h3>
 
       <div class="skill-item">
         <div class="skill-info">
@@ -126,7 +134,7 @@
     </div>
 
     <div class="skills-group reveal reveal-delay-1">
-      <h3 class="skills-group-title">IA & Machine Learning</h3>
+      <h3 class="skills-group-title" data-i18n="about.skills.groups.ai.title">IA & Machine Learning</h3>
 
       <div class="skill-item">
         <div class="skill-info">
@@ -150,7 +158,7 @@
 
       <div class="skill-item">
         <div class="skill-info">
-          <span>Vision par ordinateur (OpenCV)</span>
+          <span data-i18n="about.skills.items.visionOpencv">Vision par ordinateur (OpenCV)</span>
           <span>60%</span>
         </div>
         <div class="progress-bar">
@@ -171,7 +179,7 @@
     </div>
 
     <div class="skills-group">
-      <h3 class="skills-group-title">Outils & Data</h3>
+      <h3 class="skills-group-title" data-i18n="about.skills.groups.tools.title">Outils & Data</h3>
 
       <div class="skill-item">
         <div class="skill-info">
@@ -239,38 +247,38 @@
 <!-- TIMELINE -->
 <section class="timeline-section">
   <div class="section-header">
-    <span class="section-label">Parcours</span>
-    <h2 class="section-title">Mon <em>histoire</em></h2>
+    <span class="section-label" data-i18n="about.timeline.label">Parcours</span>
+    <h2 class="section-title" data-i18n-html="about.timeline.title">Mon <em>histoire</em></h2>
   </div>
 
   <div class="timelines-wrapper">
 
     <!-- FORMATION -->
     <div class="timeline-col reveal reveal-delay-2">
-      <h3 class="timeline-col-title">🎓 Formations</h3>
+      <h3 class="timeline-col-title" data-i18n="about.timeline.education.columnTitle">🎓 Formations</h3>
       <div class="timeline">
 
         <div class="timeline-item">
-          <div class="timeline-date">Mars 2026 — aujourd'hui</div>
+          <div class="timeline-date" data-i18n="about.timeline.education.items.0.date">Mars 2026 — aujourd'hui</div>
           <div class="timeline-content">
-            <h4>Bachelor Informatique — ETNA</h4>
-            <p>Spécialisation Intelligence Artificielle. Python, Vue.js, React, Angular, Docker.</p>
+            <h4 data-i18n="about.timeline.education.items.0.title">Bachelor Informatique — ETNA</h4>
+            <p data-i18n="about.timeline.education.items.0.description">Spécialisation Intelligence Artificielle. Python, Vue.js, React, Angular, Docker.</p>
           </div>
         </div>
 
         <div class="timeline-item">
-          <div class="timeline-date">Mars 2024 — Janvier 2026</div>
+          <div class="timeline-date" data-i18n="about.timeline.education.items.1.date">Mars 2024 — Janvier 2026</div>
           <div class="timeline-content">
-            <h4>Cycle Préparatoire — ESAIP Angers</h4>
-            <p>Fondamentaux scientifiques : mathématiques, algorithmique, physique.</p>
+            <h4 data-i18n="about.timeline.education.items.1.title">Cycle Préparatoire — ESAIP Angers</h4>
+            <p data-i18n="about.timeline.education.items.1.description">Fondamentaux scientifiques : mathématiques, algorithmique, physique.</p>
           </div>
         </div>
 
         <div class="timeline-item">
-          <div class="timeline-date">Septembre 2022 — Février 2023</div>
+          <div class="timeline-date" data-i18n="about.timeline.education.items.2.date">Septembre 2022 — Février 2023</div>
           <div class="timeline-content">
-            <h4>Première année de Médecine Générale — Faculté des Sciences de la Santé de Lomé (Togo)</h4>
-            <p>Année accomplie. Stage en maternité (débuté). Cette expérience a développé ma rigueur et ma capacité à analyser des situations complexes.</p>
+            <h4 data-i18n="about.timeline.education.items.2.title">Première année de Médecine Générale — Faculté des Sciences de la Santé de Lomé (Togo)</h4>
+            <p data-i18n="about.timeline.education.items.2.description">Année accomplie. Stage en maternité (débuté). Cette expérience a développé ma rigueur et ma capacité à analyser des situations complexes.</p>
           </div>
         </div>
 
@@ -279,22 +287,22 @@
 
     <!-- EXPÉRIENCE -->
     <div class="timeline-col reveal reveal-delay-2">
-      <h3 class="timeline-col-title">💼 Expériences</h3>
+      <h3 class="timeline-col-title" data-i18n="about.timeline.experience.columnTitle">💼 Expériences</h3>
       <div class="timeline">
 
         <div class="timeline-item">
-          <div class="timeline-date">Octobre 2024 - Octobre 2025</div>
+          <div class="timeline-date" data-i18n="about.timeline.experience.items.0.date">Octobre 2024 - Octobre 2025</div>
           <div class="timeline-content">
-            <h4>Équipière polyvalente — Burger King Angers</h4>
-            <p>Réactivité, travail en équipe et gestion du stress en environnement dynamique.</p>
+            <h4 data-i18n="about.timeline.experience.items.0.title">Équipière polyvalente — Burger King Angers</h4>
+            <p data-i18n="about.timeline.experience.items.0.description">Réactivité, travail en équipe et gestion du stress en environnement dynamique.</p>
           </div>
         </div>
 
         <div class="timeline-item">
-          <div class="timeline-date">Juin 2024 - Septembre 2024</div>
+          <div class="timeline-date" data-i18n="about.timeline.experience.items.1.date">Juin 2024 - Septembre 2024</div>
           <div class="timeline-content">
-            <h4>Employée et stagiaire en Vente — Jacqueline RIU Angers</h4>
-            <p>Vente, Encaissement, Merchandising, Conseil client, Ouverture et fermeture de la caisse.</p>
+            <h4 data-i18n="about.timeline.experience.items.1.title">Employée et stagiaire en Vente — Jacqueline RIU Angers</h4>
+            <p data-i18n="about.timeline.experience.items.1.description">Vente, Encaissement, Merchandising, Conseil client, Ouverture et fermeture de la caisse.</p>
           </div>
         </div>
 
@@ -306,46 +314,46 @@
 <!-- CENTRES D'INTÉRÊT -->
 <section class="interests">
   <div class="section-header">
-    <span class="section-label">Au-delà du code</span>
-    <h2 class="section-title">Ce qui me <em>passionne</em></h2>
+    <span class="section-label" data-i18n="about.interests.label">Au-delà du code</span>
+    <h2 class="section-title" data-i18n-html="about.interests.title">Ce qui me <em>passionne</em></h2>
   </div>
 
   <div class="interests-grid">
 
     <div class="interest-card reveal reveal-delay-1">
       <div class="interest-icon">🎸</div>
-      <h3>Guitare</h3>
-      <p>En apprentissage, la musique est pour moi un espace de créativité et de liberté.</p>
+      <h3 data-i18n="about.interests.items.0.title">Guitare</h3>
+      <p data-i18n="about.interests.items.0.description">En apprentissage, la musique est pour moi un espace de créativité et de liberté.</p>
     </div>
 
     <div class="interest-card reveal reveal-delay-1">
       <div class="interest-icon">🎨</div>
-      <h3>Design graphique</h3>
-      <p>Création visuelle, identité de marque et mise en page — l'esthétique au service du message.</p>
+      <h3 data-i18n="about.interests.items.1.title">Design graphique</h3>
+      <p data-i18n="about.interests.items.1.description">Création visuelle, identité de marque et mise en page — l'esthétique au service du message.</p>
     </div>
 
     <div class="interest-card reveal reveal-delay-1">
       <div class="interest-icon">📷</div>
-      <h3>Photographie</h3>
-      <p>Capturer des instants, jouer avec la lumière et raconter des histoires en images.</p>
+      <h3 data-i18n="about.interests.items.2.title">Photographie</h3>
+      <p data-i18n="about.interests.items.2.description">Capturer des instants, jouer avec la lumière et raconter des histoires en images.</p>
     </div>
 
     <div class="interest-card reveal reveal-delay-1">
       <div class="interest-icon">🧶</div>
-      <h3>Tricot & Crochet</h3>
-      <p>La patience et la précision du tricot comme métaphore du code — chaque maille compte.</p>
+      <h3 data-i18n="about.interests.items.3.title">Tricot & Crochet</h3>
+      <p data-i18n="about.interests.items.3.description">La patience et la précision du tricot comme métaphore du code — chaque maille compte.</p>
     </div>
 
     <div class="interest-card reveal reveal-delay-1">
       <div class="interest-icon">🖌️</div>
-      <h3>Peinture</h3>
-      <p>Expression artistique libre, mélange de couleurs et d'émotions sur toile.</p>
+      <h3 data-i18n="about.interests.items.4.title">Peinture</h3>
+      <p data-i18n="about.interests.items.4.description">Expression artistique libre, mélange de couleurs et d'émotions sur toile.</p>
     </div>
 
     <div class="interest-card reveal reveal-delay-1">
       <div class="interest-icon">✈️</div>
-      <h3>Voyage</h3>
-      <p>Ghana, Bénin, Côte d'Ivoire — explorer d'autres cultures nourrit ma créativité et mon ouverture d'esprit.</p>
+      <h3 data-i18n="about.interests.items.5.title">Voyage</h3>
+      <p data-i18n="about.interests.items.5.description">Ghana, Bénin, Côte d'Ivoire — explorer d'autres cultures nourrit ma créativité et mon ouverture d'esprit.</p>
     </div>
 
   </div>
@@ -355,24 +363,25 @@
   <div class="footer-content">
     <div class="footer-left">
       <span class="footer-logo">Sonia-Ethel<span class="footer-dot">.</span></span>
-      <p class="footer-tagline">Étudiante en IA & Big Data — ETNA 2026</p>
+      <p class="footer-tagline" data-i18n="footer.tagline">Étudiante en IA & Big Data — ETNA 2026</p>
     </div>
     <div class="footer-links">
-      <a href="index.html">Accueil</a>
-      <a href="about.html">À propos</a>
-      <a href="portfolio.html">Portfolio</a>
+      <a href="index.html" data-i18n="footer.home">Accueil</a>
+      <a href="about.html" data-i18n="footer.about">À propos</a>
+      <a href="portfolio.html" data-i18n="footer.portfolio">Portfolio</a>
     </div>
     <div class="footer-socials">
-      <a href="https://github.com/Sonia-Ethel" target="_blank">GitHub</a>
-      <a href="https://www.linkedin.com/in/sonia-ethelmontchon" target="_blank">LinkedIn</a>
+      <a href="https://github.com/Sonia-Ethel" target="_blank" data-i18n="footer.github">GitHub</a>
+      <a href="https://www.linkedin.com/in/sonia-ethelmontchon" target="_blank" data-i18n="footer.linkedin">LinkedIn</a>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2026 Sonia-Ethel Montchon — Tous droits réservés</p>
+    <p data-i18n="footer.copyright">© 2026 Sonia-Ethel Montchon — Tous droits réservés</p>
   </div>
 </footer>
-  <button class="scroll-top" id="scrollTop" title="Retour en haut">↑</button>
+  <button class="scroll-top" id="scrollTop" data-i18n-attr="title:common.scrollTop" title="Retour en haut">↑</button>
 
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

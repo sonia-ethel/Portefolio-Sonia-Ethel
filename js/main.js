@@ -30,47 +30,20 @@ if (themeBtn) {
   });
 }
 
-// === CITATIONS ===
-const citations = [
-  { text: "Le code est comme l'humour. Quand on doit l'expliquer, c'est qu'il est mauvais.", author: "Cory House" },
-  { text: "La simplicité est la sophistication suprême.", author: "Léonard de Vinci" },
-  { text: "Tout le monde devrait apprendre à programmer un ordinateur, car cela vous apprend à penser.", author: "Steve Jobs" },
-  { text: "Le meilleur moyen de prédire l'avenir est de le créer.", author: "Alan Kay" },
-  { text: "D'abord, résolvez le problème. Ensuite, écrivez le code.", author: "John Johnson" },
-  { text: "L'expérience est le nom que chacun donne à ses erreurs.", author: "Oscar Wilde" },
-  { text: "Le succès c'est tomber sept fois et se relever huit.", author: "Proverbe japonais" },
-  { text: "Les données sont le pétrole du XXIe siècle.", author: "Clive Humby" },
-  { text: "L'intelligence artificielle est la nouvelle électricité.", author: "Andrew Ng" },
-  { text: "Construis quelque chose dont tu es fier.", author: "Anonyme" },
-  { text: "Un programme qui produit des résultats incorrects deux fois plus vite n'est pas deux fois meilleur, il est pire.", author: "Tom Cargill" },
-  { text: "La créativité, c'est l'intelligence qui s'amuse.", author: "Albert Einstein" },
-  { text: "Ce n'est pas parce que les choses sont difficiles que nous n'osons pas, c'est parce que nous n'osons pas qu'elles sont difficiles.", author: "Sénèque" },
-  { text: "Le voyage de mille lieues commence par un seul pas.", author: "Lao Tseu" },
-  { text: "Peu importe combien vous êtes lent, vous êtes encore devant tous ceux qui n'ont pas commencé.", author: "Confucius" },
-  { text: "Les bugs sont juste des fonctionnalités non documentées.", author: "Anonyme" },
-  { text: "Apprendre sans réfléchir est vain. Réfléchir sans apprendre est dangereux.", author: "Confucius" },
-  { text: "La technologie est mieux quand elle rapproche les gens.", author: "Matt Mullenweg" },
-  { text: "Une interface bien conçue se fait oublier.", author: "Anonyme" },
-  { text: "Le design n'est pas juste ce à quoi ça ressemble. Le design c'est comment ça fonctionne.", author: "Steve Jobs" },
-  { text: "Il n'y a pas d'échec, seulement des retours d'expérience.", author: "Anonyme" },
-  { text: "Sois le changement que tu veux voir dans le monde.", author: "Mahatma Gandhi" },
-  { text: "La meilleure façon d'apprendre est de faire.", author: "Richard Branson" },
-  { text: "Chaque expert a un jour été un débutant.", author: "Helen Hayes" },
-  { text: "Le secret pour avancer est de commencer.", author: "Mark Twain" },
-];
-
+// === CITATIONS (chargées depuis locales/<lang>.json via i18n.js) ===
+let citations = [];
 let lastIndex = -1;
 
 function fetchQuote() {
   const quoteText = document.getElementById('quoteText');
   const quoteAuthor = document.getElementById('quoteAuthor');
 
-  if (!quoteText) return;
+  if (!quoteText || citations.length === 0) return;
 
   let randomIndex;
   do {
     randomIndex = Math.floor(Math.random() * citations.length);
-  } while (randomIndex === lastIndex);
+  } while (randomIndex === lastIndex && citations.length > 1);
   lastIndex = randomIndex;
 
   const citation = citations[randomIndex];
@@ -82,8 +55,6 @@ function fetchQuote() {
     quoteText.style.opacity = '1';
   }, 400);
 }
-
-fetchQuote();
 
 const refreshBtn = document.getElementById('quoteRefresh');
 if (refreshBtn) {
@@ -156,18 +127,13 @@ if (burgerBtn) {
   });
 }
 
-// === MORPHING TEXTE ===
+// === MORPHING TEXTE (mots chargés depuis locales/<lang>.json via i18n.js) ===
 const morphText = document.getElementById('morphText');
+let morphTimer = null;
 
-if (morphText) {
-  const words = [
-    'Sonia-Ethel',
-    'Étudiante en IA',
-    'Créative',
-    'Data Analyst',
-    'Curieuse',
-    'Sonia-Ethel'
-  ];
+function startMorphing(words) {
+  if (!morphText || !words || words.length === 0) return;
+  if (morphTimer) clearTimeout(morphTimer);
 
   let wordIndex = 0;
   let charIndex = 0;
@@ -184,7 +150,7 @@ if (morphText) {
 
     const partial = currentWord.substring(0, charIndex);
 
-    if (currentWord === 'Sonia-Ethel') {
+    if (currentWord === words[0]) {
       morphText.innerHTML = partial.replace('-', '<em>-</em>');
     } else {
       morphText.textContent = partial;
@@ -203,11 +169,21 @@ if (morphText) {
       delay = 300;
     }
 
-    setTimeout(type, delay);
+    morphTimer = setTimeout(type, delay);
   }
 
-  setTimeout(type, 1000);
+  morphTimer = setTimeout(type, 1000);
 }
+
+// === BRANCHEMENT SUR LES TRADUCTIONS ===
+// Se relance à chaque chargement de langue (initial + changement FR/EN)
+window.addEventListener('i18n:ready', (event) => {
+  const dict = event.detail.dict;
+  citations = (dict.home && dict.home.quotes) || [];
+  lastIndex = -1;
+  fetchQuote();
+  startMorphing((dict.home && dict.home.morph) || []);
+});
 
 // === COMPTEURS ANIMÉS ===
 const counters = document.querySelectorAll('.counter-number');

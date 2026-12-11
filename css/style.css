@@ -896,6 +896,51 @@ body.dark .card-title {
   }
 }
 
+/* === SÉLECTEUR DE LANGUE === */
+.lang-switch {
+  display: flex;
+  border: 1px solid #e5e5e5;
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.lang-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: #555;
+  padding: 0.35rem 0.7rem;
+  transition: all 0.2s;
+}
+
+.lang-btn:hover {
+  color: #1a1a1a;
+}
+
+.lang-btn.active {
+  background-color: #b5935a;
+  color: #fff;
+}
+
+body.dark .lang-switch {
+  border-color: #333;
+}
+
+body.dark .lang-btn {
+  color: #f0ece4;
+}
+
+body.dark .lang-btn.active {
+  background-color: #b5935a;
+  color: #1a1a1a;
+}
+
+.mobile-menu .lang-switch {
+  margin-top: 0.5rem;
+}
+
 /* === THEME TOGGLE === */
 .theme-btn {
   background: none;

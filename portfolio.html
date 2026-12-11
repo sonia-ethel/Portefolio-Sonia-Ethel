@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Portfolio — Sonia-Ethel</title>
+<title data-i18n="meta.portfolio.title">Portfolio — Sonia-Ethel</title>
 <link rel="icon" type="image/png" href="assets/favicon.png">
 <link rel="stylesheet" href="css/style.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -15,13 +15,17 @@
     <header>
         <nav>
             <div class="nav-logo">
-            <a href="index.html">MonPortfolio</a>
+            <a href="index.html" data-i18n="nav.logo">MonPortfolio</a>
             </div>
             <ul class="nav-links">
-              <li><a href="index.html">Accueil</a></li>
-              <li><a href="about.html">À propos</a></li>
-              <li><a href="portfolio.html" class="active">Portfolio</a></li>
-              <li><a href="portfolio.html#contact" class="nav-contact">Contacter</a></li>
+              <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+              <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+              <li><a href="portfolio.html" class="active" data-i18n="nav.portfolio">Portfolio</a></li>
+              <li><a href="portfolio.html#contact" class="nav-contact" data-i18n="nav.contact">Contacter</a></li>
+              <div class="lang-switch" role="group" aria-label="Language">
+                <button type="button" class="lang-btn" data-lang="fr">FR</button>
+                <button type="button" class="lang-btn" data-lang="en">EN</button>
+              </div>
               <button id="theme-toggle" class="theme-btn">🌙</button>
             </ul>
             <button class="burger-btn" id="burgerBtn">
@@ -33,15 +37,19 @@
     </header>
     <!-- MENU MOBILE -->
 <div class="mobile-menu" id="mobileMenu">
-  <a href="index.html">Accueil</a>
-  <a href="about.html">À propos</a>
-  <a href="portfolio.html" class="active">Portfolio</a>
+  <a href="index.html" data-i18n="nav.home">Accueil</a>
+  <a href="about.html" data-i18n="nav.about">À propos</a>
+  <a href="portfolio.html" class="active" data-i18n="nav.portfolio">Portfolio</a>
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" class="lang-btn" data-lang="fr">FR</button>
+    <button type="button" class="lang-btn" data-lang="en">EN</button>
+  </div>
 </div>
     <main>
 <section class="projects-carousel">
   <div class="section-header">
-    <span class="section-label">Mes réalisations</span>
-    <h2 class="section-title">Portfolio</h2>
+    <span class="section-label" data-i18n="portfolio.header.label">Mes réalisations</span>
+    <h2 class="section-title" data-i18n="portfolio.header.title">Portfolio</h2>
   </div>
 
   <div class="carousel">
@@ -52,14 +60,14 @@
           <div class="card-img">
             <img id="img-mln" src="" alt="Machine Learning" loading="lazy"/>
             <div class="card-overlay">
-              <a href="https://github.com/sonia-ethel/AIL-MLN3-Machine-Learning" target="_blank" class="btn-card-overlay">Voir sur GitHub →</a>
+              <a href="https://github.com/sonia-ethel/AIL-MLN3-Machine-Learning" target="_blank" class="btn-card-overlay" data-i18n="portfolio.carousel.viewGithub">Voir sur GitHub →</a>
             </div>
           </div>
-          <span class="card-badge" style="--badge-color: #14b8a6">Machine Learning</span>
+          <span class="card-badge" style="--badge-color: #14b8a6" data-i18n="portfolio.projects.mln.badge">Machine Learning</span>
           <div class="card-body">
-            <h3 class="card-title">Scoring d'incidents clients</h3>
-            <p class="card-desc">Prédire le risque d'incident client à partir de données réelles : nettoyage, séparation entraînement/validation/test et modèles de classification avec scikit-learn.</p>
-            <p class="card-edge">🔗 Perspective Edge : la rigueur nécessaire pour qu'un modèle reste fiable une fois embarqué sur un robot.</p>
+            <h3 class="card-title" data-i18n="portfolio.projects.mln.title">Scoring d'incidents clients</h3>
+            <p class="card-desc" data-i18n="portfolio.projects.mln.description">Prédire le risque d'incident client à partir de données réelles : nettoyage, séparation entraînement/validation/test et modèles de classification avec scikit-learn.</p>
+            <p class="card-edge" data-i18n="portfolio.projects.mln.edge">🔗 Perspective Edge : la rigueur nécessaire pour qu'un modèle reste fiable une fois embarqué sur un robot.</p>
           </div>
           <div class="card-line" style="--line-color: #14b8a6"></div>
         </div>
@@ -70,14 +78,14 @@
           <div class="card-img">
             <img id="img-vision" src="" alt="Vision par ordinateur" loading="lazy"/>
             <div class="card-overlay">
-              <a href="https://github.com/sonia-ethel/AIL-IMG3-Vision" target="_blank" class="btn-card-overlay">Voir sur GitHub →</a>
+              <a href="https://github.com/sonia-ethel/AIL-IMG3-Vision" target="_blank" class="btn-card-overlay" data-i18n="portfolio.carousel.viewGithub">Voir sur GitHub →</a>
             </div>
           </div>
-          <span class="card-badge" style="--badge-color: #a855f7">Vision par ordinateur</span>
+          <span class="card-badge" style="--badge-color: #a855f7" data-i18n="portfolio.projects.vision.badge">Vision par ordinateur</span>
           <div class="card-body">
-            <h3 class="card-title">Contrôle qualité visuel</h3>
-            <p class="card-desc">Classer automatiquement des pièces industrielles (conforme ou défaut) à partir d'images, avec OpenCV et scikit-learn.</p>
-            <p class="card-edge">🔗 Perspective Edge : le même principe qu'une caméra intelligente qui doit décider seule, en temps réel.</p>
+            <h3 class="card-title" data-i18n="portfolio.projects.vision.title">Contrôle qualité visuel</h3>
+            <p class="card-desc" data-i18n="portfolio.projects.vision.description">Classer automatiquement des pièces industrielles (conforme ou défaut) à partir d'images, avec OpenCV et scikit-learn.</p>
+            <p class="card-edge" data-i18n="portfolio.projects.vision.edge">🔗 Perspective Edge : le même principe qu'une caméra intelligente qui doit décider seule, en temps réel.</p>
           </div>
           <div class="card-line" style="--line-color: #a855f7"></div>
         </div>
@@ -88,13 +96,13 @@
           <div class="card-img">
             <img id="img-vrt" src="" alt="Virtualisation" loading="lazy"/>
             <div class="card-overlay">
-              <a href="https://github.com/sonia-ethel/TIC-VRT3-Virtualisation" target="_blank" class="btn-card-overlay">Voir sur GitHub →</a>
+              <a href="https://github.com/sonia-ethel/TIC-VRT3-Virtualisation" target="_blank" class="btn-card-overlay" data-i18n="portfolio.carousel.viewGithub">Voir sur GitHub →</a>
             </div>
           </div>
-          <span class="card-badge" style="--badge-color: #6366f1">Virtualisation</span>
+          <span class="card-badge" style="--badge-color: #6366f1" data-i18n="portfolio.projects.vrt.badge">Virtualisation</span>
           <div class="card-body">
-            <h3 class="card-title">Labo de virtualisation & conteneurs</h3>
-            <p class="card-desc">Installation et mise en réseau de plusieurs systèmes (VMs, virtualisation imbriquée, conteneurs Docker) pour comprendre comment une application est hébergée.</p>
+            <h3 class="card-title" data-i18n="portfolio.projects.vrt.title">Labo de virtualisation & conteneurs</h3>
+            <p class="card-desc" data-i18n="portfolio.projects.vrt.description">Installation et mise en réseau de plusieurs systèmes (VMs, virtualisation imbriquée, conteneurs Docker) pour comprendre comment une application est hébergée.</p>
           </div>
           <div class="card-line" style="--line-color: #6366f1"></div>
         </div>
@@ -105,13 +113,13 @@
           <div class="card-img">
             <img id="img-tdd" src="" alt="Tests logiciels" loading="lazy"/>
             <div class="card-overlay">
-              <a href="https://github.com/sonia-ethel/TIC-TDD3-Tests" target="_blank" class="btn-card-overlay">Voir sur GitHub →</a>
+              <a href="https://github.com/sonia-ethel/TIC-TDD3-Tests" target="_blank" class="btn-card-overlay" data-i18n="portfolio.carousel.viewGithub">Voir sur GitHub →</a>
             </div>
           </div>
-          <span class="card-badge" style="--badge-color: #f97316">Tests logiciels</span>
+          <span class="card-badge" style="--badge-color: #f97316" data-i18n="portfolio.projects.tdd.badge">Tests logiciels</span>
           <div class="card-body">
-            <h3 class="card-title">Tests & qualité d'une API</h3>
-            <p class="card-desc">Analyse de risques et écriture de tests automatisés (Jest) sur une API existante, avec détection de plusieurs bugs métier réels.</p>
+            <h3 class="card-title" data-i18n="portfolio.projects.tdd.title">Tests & qualité d'une API</h3>
+            <p class="card-desc" data-i18n="portfolio.projects.tdd.description">Analyse de risques et écriture de tests automatisés (Jest) sur une API existante, avec détection de plusieurs bugs métier réels.</p>
           </div>
           <div class="card-line" style="--line-color: #f97316"></div>
         </div>
@@ -122,13 +130,13 @@
           <div class="card-img">
             <img id="img-dvc" src="" alt="C" loading="lazy"/>
             <div class="card-overlay">
-              <a href="https://github.com/sonia-ethel/TIC-DVC3-DevOps" target="_blank" class="btn-card-overlay">Voir sur GitHub →</a>
+              <a href="https://github.com/sonia-ethel/TIC-DVC3-DevOps" target="_blank" class="btn-card-overlay" data-i18n="portfolio.carousel.viewGithub">Voir sur GitHub →</a>
             </div>
           </div>
-          <span class="card-badge" style="--badge-color: #84cc16">C</span>
+          <span class="card-badge" style="--badge-color: #84cc16" data-i18n="portfolio.projects.dvc.badge">C</span>
           <div class="card-body">
-            <h3 class="card-title">Réimplémentation de la commande ls</h3>
-            <p class="card-desc">Recréer la commande Unix ls en langage C, avec gestion manuelle de la mémoire et tests de conformité face à l'original.</p>
+            <h3 class="card-title" data-i18n="portfolio.projects.dvc.title">Réimplémentation de la commande ls</h3>
+            <p class="card-desc" data-i18n="portfolio.projects.dvc.description">Recréer la commande Unix ls en langage C, avec gestion manuelle de la mémoire et tests de conformité face à l'original.</p>
           </div>
           <div class="card-line" style="--line-color: #84cc16"></div>
         </div>
@@ -139,13 +147,13 @@
           <div class="card-img">
             <img id="img-python" src="" alt="Python" loading="lazy"/>
             <div class="card-overlay">
-              <a href="https://github.com/sonia-ethel/Projets-ETNA" target="_blank" class="btn-card-overlay">Voir sur GitHub →</a>
+              <a href="https://github.com/sonia-ethel/Projets-ETNA" target="_blank" class="btn-card-overlay" data-i18n="portfolio.carousel.viewGithub">Voir sur GitHub →</a>
             </div>
           </div>
-          <span class="card-badge" style="--badge-color: #3b82f6">Python</span>
+          <span class="card-badge" style="--badge-color: #3b82f6" data-i18n="portfolio.projects.python.badge">Python</span>
           <div class="card-body">
-            <h3 class="card-title">Jeu interactif</h3>
-            <p class="card-desc">Application de jeu complète en Python avec logique algorithmique et POO.</p>
+            <h3 class="card-title" data-i18n="portfolio.projects.python.title">Jeu interactif</h3>
+            <p class="card-desc" data-i18n="portfolio.projects.python.description">Application de jeu complète en Python avec logique algorithmique et POO.</p>
           </div>
           <div class="card-line" style="--line-color: #3b82f6"></div>
         </div>
@@ -156,13 +164,13 @@
           <div class="card-img">
             <img id="img-biblio" src="" alt="Bibliothèque" loading="lazy"/>
             <div class="card-overlay">
-              <a href="https://github.com/sonia-ethel/Projets-ETNA" target="_blank" class="btn-card-overlay">Voir sur GitHub →</a>
+              <a href="https://github.com/sonia-ethel/Projets-ETNA" target="_blank" class="btn-card-overlay" data-i18n="portfolio.carousel.viewGithub">Voir sur GitHub →</a>
             </div>
           </div>
-          <span class="card-badge" style="--badge-color: #8b5cf6">Web + SQL</span>
+          <span class="card-badge" style="--badge-color: #8b5cf6" data-i18n="portfolio.projects.biblio.badge">Web + SQL</span>
           <div class="card-body">
-            <h3 class="card-title">Gestion de bibliothèque</h3>
-            <p class="card-desc">Application web complète avec base de données, modélisation UML et SQL.</p>
+            <h3 class="card-title" data-i18n="portfolio.projects.biblio.title">Gestion de bibliothèque</h3>
+            <p class="card-desc" data-i18n="portfolio.projects.biblio.description">Application web complète avec base de données, modélisation UML et SQL.</p>
           </div>
           <div class="card-line" style="--line-color: #8b5cf6"></div>
         </div>
@@ -173,13 +181,13 @@
           <div class="card-img">
             <img id="img-vue" src="" alt="Vue.js" loading="lazy"/>
             <div class="card-overlay">
-              <a href="https://github.com/sonia-ethel/Projets-ETNA/tree/main/Semaine-1-Jour-5-Soutenance" target="_blank" class="btn-card-overlay">Voir sur GitHub →</a>
+              <a href="https://github.com/sonia-ethel/Projets-ETNA/tree/main/Semaine-1-Jour-5-Soutenance" target="_blank" class="btn-card-overlay" data-i18n="portfolio.carousel.viewGithub">Voir sur GitHub →</a>
             </div>
           </div>
-          <span class="card-badge" style="--badge-color: #10b981">Vue.js</span>
+          <span class="card-badge" style="--badge-color: #10b981" data-i18n="portfolio.projects.vue.badge">Vue.js</span>
           <div class="card-body">
-            <h3 class="card-title">App Vue.js</h3>
-            <p class="card-desc">Application frontend moderne avec TypeScript, CRUD complet et Vitest.</p>
+            <h3 class="card-title" data-i18n="portfolio.projects.vue.title">App Vue.js</h3>
+            <p class="card-desc" data-i18n="portfolio.projects.vue.description">Application frontend moderne avec TypeScript, CRUD complet et Vitest.</p>
           </div>
           <div class="card-line" style="--line-color: #10b981"></div>
         </div>
@@ -190,13 +198,13 @@
           <div class="card-img">
             <img id="img-react" src="" alt="React" loading="lazy"/>
             <div class="card-overlay">
-              <a href="https://github.com/sonia-ethel/Projets-ETNA/tree/main/Semaine-2-Jour-3-Soutenance" target="_blank" class="btn-card-overlay">Voir sur GitHub →</a>
+              <a href="https://github.com/sonia-ethel/Projets-ETNA/tree/main/Semaine-2-Jour-3-Soutenance" target="_blank" class="btn-card-overlay" data-i18n="portfolio.carousel.viewGithub">Voir sur GitHub →</a>
             </div>
           </div>
-          <span class="card-badge" style="--badge-color: #06b6d4">React</span>
+          <span class="card-badge" style="--badge-color: #06b6d4" data-i18n="portfolio.projects.react.badge">React</span>
           <div class="card-body">
-            <h3 class="card-title">App React</h3>
-            <p class="card-desc">Application React avec TypeScript, hooks et React Router.</p>
+            <h3 class="card-title" data-i18n="portfolio.projects.react.title">App React</h3>
+            <p class="card-desc" data-i18n="portfolio.projects.react.description">Application React avec TypeScript, hooks et React Router.</p>
           </div>
           <div class="card-line" style="--line-color: #06b6d4"></div>
         </div>
@@ -207,13 +215,13 @@
           <div class="card-img">
             <img id="img-angular" src="" alt="Angular" loading="lazy"/>
             <div class="card-overlay">
-              <a href="https://github.com/sonia-ethel/Projets-ETNA/tree/main/Semaine-3-Jour-3-Soutenance" target="_blank" class="btn-card-overlay">Voir sur GitHub →</a>
+              <a href="https://github.com/sonia-ethel/Projets-ETNA/tree/main/Semaine-3-Jour-3-Soutenance" target="_blank" class="btn-card-overlay" data-i18n="portfolio.carousel.viewGithub">Voir sur GitHub →</a>
             </div>
           </div>
-          <span class="card-badge" style="--badge-color: #ef4444">Angular</span>
+          <span class="card-badge" style="--badge-color: #ef4444" data-i18n="portfolio.projects.angular.badge">Angular</span>
           <div class="card-body">
-            <h3 class="card-title">App Angular</h3>
-            <p class="card-desc">Application Angular avec composants, routing et architecture modulaire.</p>
+            <h3 class="card-title" data-i18n="portfolio.projects.angular.title">App Angular</h3>
+            <p class="card-desc" data-i18n="portfolio.projects.angular.description">Application Angular avec composants, routing et architecture modulaire.</p>
           </div>
           <div class="card-line" style="--line-color: #ef4444"></div>
         </div>
@@ -224,13 +232,13 @@
           <div class="card-img">
             <img id="img-docker" src="" alt="Docker" loading="lazy"/>
             <div class="card-overlay">
-              <a href="https://github.com/sonia-ethel/Projets-ETNA/tree/main/Semaine-5-Jour-3-Soutenance" target="_blank" class="btn-card-overlay">Voir sur GitHub →</a>
+              <a href="https://github.com/sonia-ethel/Projets-ETNA/tree/main/Semaine-5-Jour-3-Soutenance" target="_blank" class="btn-card-overlay" data-i18n="portfolio.carousel.viewGithub">Voir sur GitHub →</a>
             </div>
           </div>
-          <span class="card-badge" style="--badge-color: #0ea5e9">Docker</span>
+          <span class="card-badge" style="--badge-color: #0ea5e9" data-i18n="portfolio.projects.docker.badge">Docker</span>
           <div class="card-body">
-            <h3 class="card-title">Conteneurisation</h3>
-            <p class="card-desc">Gestion de conteneurs Docker, Dockerfiles et déploiement.</p>
+            <h3 class="card-title" data-i18n="portfolio.projects.docker.title">Conteneurisation</h3>
+            <p class="card-desc" data-i18n="portfolio.projects.docker.description">Gestion de conteneurs Docker, Dockerfiles et déploiement.</p>
           </div>
           <div class="card-line" style="--line-color: #0ea5e9"></div>
         </div>
@@ -241,13 +249,13 @@
           <div class="card-img">
             <img id="img-p2b" src="" alt="P2B" loading="lazy"/>
             <div class="card-overlay">
-              <a href="#" target="_blank" class="btn-card-overlay">Voir sur GitHub →</a>
+              <a href="#" target="_blank" class="btn-card-overlay" data-i18n="portfolio.carousel.viewGithub">Voir sur GitHub →</a>
             </div>
           </div>
-          <span class="card-badge" style="--badge-color: #f59e0b">React + Node.js</span>
+          <span class="card-badge" style="--badge-color: #f59e0b" data-i18n="portfolio.projects.p2b.badge">React + Node.js</span>
           <div class="card-body">
-            <h3 class="card-title">P2B – Plateforme de location</h3>
-            <p class="card-desc">Application web complète de location de logements (type Airbnb) avec backend, interface utilisateur et base de données. Projet de groupe.</p>
+            <h3 class="card-title" data-i18n="portfolio.projects.p2b.title">P2B – Plateforme de location</h3>
+            <p class="card-desc" data-i18n="portfolio.projects.p2b.description">Application web complète de location de logements (type Airbnb) avec backend, interface utilisateur et base de données. Projet de groupe.</p>
           </div>
           <div class="card-line" style="--line-color: #f59e0b"></div>
         </div>
@@ -267,28 +275,28 @@
 
 <section class="contact reveal" id="contact">
   <div class="section-header">
-    <span class="section-label">Me contacter</span>
-    <h2 class="section-title">Travaillons ensemble</h2>
-    <p class="section-desc">Un projet, une question, une opportunité ? Je suis disponible.</p>
+    <span class="section-label" data-i18n="portfolio.contact.label">Me contacter</span>
+    <h2 class="section-title" data-i18n="portfolio.contact.title">Travaillons ensemble</h2>
+    <p class="section-desc" data-i18n="portfolio.contact.description">Un projet, une question, une opportunité ? Je suis disponible.</p>
   </div>
 
 <form class="contact-form" action="https://formspree.io/f/mrejkwbz" method="POST" novalidate>
   <div class="form-group">
-    <label for="name">Nom</label>
-    <input type="text" name="name" id="name" placeholder="Votre nom" required />
+    <label for="name" data-i18n="portfolio.contact.form.nameLabel">Nom</label>
+    <input type="text" name="name" id="name" placeholder="Votre nom" data-i18n-attr="placeholder:portfolio.contact.form.namePlaceholder" required />
   </div>
 
   <div class="form-group">
-    <label for="email">Email</label>
-    <input type="email" name="email" id="email" placeholder="votre@email.com" required />
+    <label for="email" data-i18n="portfolio.contact.form.emailLabel">Email</label>
+    <input type="email" name="email" id="email" placeholder="votre@email.com" data-i18n-attr="placeholder:portfolio.contact.form.emailPlaceholder" required />
   </div>
 
   <div class="form-group">
-    <label for="message">Message</label>
-    <textarea name="message" id="message" rows="5" placeholder="Votre message..." required></textarea>
+    <label for="message" data-i18n="portfolio.contact.form.messageLabel">Message</label>
+    <textarea name="message" id="message" rows="5" placeholder="Votre message..." data-i18n-attr="placeholder:portfolio.contact.form.messagePlaceholder" required></textarea>
   </div>
 
-  <button type="submit" class="btn">Envoyer le message</button>
+  <button type="submit" class="btn" data-i18n="portfolio.contact.form.submit">Envoyer le message</button>
 </form>
 </section>
     </main>
@@ -297,24 +305,25 @@
   <div class="footer-content">
     <div class="footer-left">
       <span class="footer-logo">Sonia-Ethel<span class="footer-dot">.</span></span>
-      <p class="footer-tagline">Étudiante en IA & Big Data — ETNA 2026</p>
+      <p class="footer-tagline" data-i18n="footer.tagline">Étudiante en IA & Big Data — ETNA 2026</p>
     </div>
     <div class="footer-links">
-      <a href="index.html">Accueil</a>
-      <a href="about.html">À propos</a>
-      <a href="portfolio.html">Portfolio</a>
+      <a href="index.html" data-i18n="footer.home">Accueil</a>
+      <a href="about.html" data-i18n="footer.about">À propos</a>
+      <a href="portfolio.html" data-i18n="footer.portfolio">Portfolio</a>
     </div>
     <div class="footer-socials">
-      <a href="https://github.com/Sonia-Ethel" target="_blank">GitHub</a>
-      <a href="https://www.linkedin.com/in/sonia-ethelmontchon" target="_blank">LinkedIn</a>
+      <a href="https://github.com/Sonia-Ethel" target="_blank" data-i18n="footer.github">GitHub</a>
+      <a href="https://www.linkedin.com/in/sonia-ethelmontchon" target="_blank" data-i18n="footer.linkedin">LinkedIn</a>
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2026 Sonia-Ethel Montchon — Tous droits réservés</p>
+    <p data-i18n="footer.copyright">© 2026 Sonia-Ethel Montchon — Tous droits réservés</p>
   </div>
 </footer>
-  <button class="scroll-top" id="scrollTop" title="Retour en haut">↑</button>
+  <button class="scroll-top" id="scrollTop" data-i18n-attr="title:common.scrollTop" title="Retour en haut">↑</button>
 
+  <script src="js/i18n.js"></script>
   <script src="js/main.js"></script>
 </body>
 </html>

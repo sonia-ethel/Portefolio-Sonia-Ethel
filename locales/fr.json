@@ -1,0 +1,250 @@
+{
+  "meta": {
+    "home": { "title": "Mon Portfolio" },
+    "about": { "title": "About Sonia-Ethel" },
+    "portfolio": { "title": "Portfolio — Sonia-Ethel" }
+  },
+  "nav": {
+    "logo": "MonPortfolio",
+    "home": "Accueil",
+    "about": "À propos",
+    "portfolio": "Portfolio",
+    "contact": "Contacter"
+  },
+  "footer": {
+    "tagline": "Étudiante en IA & Big Data — ETNA 2026",
+    "home": "Accueil",
+    "about": "À propos",
+    "portfolio": "Portfolio",
+    "github": "GitHub",
+    "linkedin": "LinkedIn",
+    "copyright": "© 2026 Sonia-Ethel Montchon — Tous droits réservés"
+  },
+  "common": {
+    "scrollTop": "Retour en haut"
+  },
+  "home": {
+    "hero": {
+      "subtitle": "Bonjour, je suis",
+      "description": "Étudiante en Bachelor Informatique à l'ETNA, spécialisée en Intelligence Artificielle et Big Data. Je construis des pipelines de données et des modèles de machine learning, du nettoyage des données jusqu'à l'évaluation.",
+      "cta": "Voir mes projets"
+    },
+    "morph": ["Sonia-Ethel", "Étudiante en IA", "Créative", "Data Analyst", "Curieuse", "Sonia-Ethel"],
+    "counters": {
+      "projects": "Projets réalisés",
+      "technologies": "Technologies maîtrisées",
+      "countries": "Pays visités",
+      "languages": "Langues parlées"
+    },
+    "quote": {
+      "loading": "Chargement...",
+      "refresh": "↻ Nouvelle citation"
+    },
+    "quotes": [
+      { "text": "Le code est comme l'humour. Quand on doit l'expliquer, c'est qu'il est mauvais.", "author": "Cory House" },
+      { "text": "La simplicité est la sophistication suprême.", "author": "Léonard de Vinci" },
+      { "text": "Tout le monde devrait apprendre à programmer un ordinateur, car cela vous apprend à penser.", "author": "Steve Jobs" },
+      { "text": "Le meilleur moyen de prédire l'avenir est de le créer.", "author": "Alan Kay" },
+      { "text": "D'abord, résolvez le problème. Ensuite, écrivez le code.", "author": "John Johnson" },
+      { "text": "L'expérience est le nom que chacun donne à ses erreurs.", "author": "Oscar Wilde" },
+      { "text": "Le succès c'est tomber sept fois et se relever huit.", "author": "Proverbe japonais" },
+      { "text": "Les données sont le pétrole du XXIe siècle.", "author": "Clive Humby" },
+      { "text": "L'intelligence artificielle est la nouvelle électricité.", "author": "Andrew Ng" },
+      { "text": "Construis quelque chose dont tu es fier.", "author": "Anonyme" },
+      { "text": "Un programme qui produit des résultats incorrects deux fois plus vite n'est pas deux fois meilleur, il est pire.", "author": "Tom Cargill" },
+      { "text": "La créativité, c'est l'intelligence qui s'amuse.", "author": "Albert Einstein" },
+      { "text": "Ce n'est pas parce que les choses sont difficiles que nous n'osons pas, c'est parce que nous n'osons pas qu'elles sont difficiles.", "author": "Sénèque" },
+      { "text": "Le voyage de mille lieues commence par un seul pas.", "author": "Lao Tseu" },
+      { "text": "Peu importe combien vous êtes lent, vous êtes encore devant tous ceux qui n'ont pas commencé.", "author": "Confucius" },
+      { "text": "Les bugs sont juste des fonctionnalités non documentées.", "author": "Anonyme" },
+      { "text": "Apprendre sans réfléchir est vain. Réfléchir sans apprendre est dangereux.", "author": "Confucius" },
+      { "text": "La technologie est mieux quand elle rapproche les gens.", "author": "Matt Mullenweg" },
+      { "text": "Une interface bien conçue se fait oublier.", "author": "Anonyme" },
+      { "text": "Le design n'est pas juste ce à quoi ça ressemble. Le design c'est comment ça fonctionne.", "author": "Steve Jobs" },
+      { "text": "Il n'y a pas d'échec, seulement des retours d'expérience.", "author": "Anonyme" },
+      { "text": "Sois le changement que tu veux voir dans le monde.", "author": "Mahatma Gandhi" },
+      { "text": "La meilleure façon d'apprendre est de faire.", "author": "Richard Branson" },
+      { "text": "Chaque expert a un jour été un débutant.", "author": "Helen Hayes" },
+      { "text": "Le secret pour avancer est de commencer.", "author": "Mark Twain" }
+    ],
+    "aboutPreview": {
+      "label": "À propos",
+      "title": "Qui suis-<em>je</em> ?",
+      "description": "Étudiante en Bachelor Informatique à l'ETNA, spécialisée en Intelligence Artificielle et Big Data. Je suis actuellement en alternance chez AI Group, où je développe des outils de chiffrage et d'automatisation des reporting. Je construis aussi mes propres pipelines de machine learning, de la donnée brute jusqu'au modèle évalué.",
+      "cta": "Découvrir mon parcours"
+    },
+    "portfolioPreview": {
+      "label": "Portfolio",
+      "title": "Mes <em>projets</em>",
+      "description": "Des applications web, des projets data, des refontes UX/UI et de l'automatisation. Découvre l'ensemble de mes réalisations, en groupe ou en individuel, durant ma formation.",
+      "cta": "Voir mes projets",
+      "items": [
+        "🤖 Scoring client (Machine Learning)",
+        "🔍 Contrôle qualité (Vision par ordinateur)",
+        "🖥️ Virtualisation & conteneurs",
+        "✅ Tests automatisés (Jest)",
+        "⚙️ Réimplémentation de ls en C",
+        "🐍 Jeu interactif Python",
+        "🐳 Conteneurisation Docker",
+        "🏠 P2B – Plateforme de location"
+      ]
+    }
+  },
+  "about": {
+    "hero": {
+      "label": "À propos",
+      "role": "Étudiante en Intelligence Artificielle & Big Data — ETNA",
+      "bio": "Étudiante en Bachelor Informatique à l'ETNA, spécialisée en Intelligence Artificielle et Big Data. Je suis actuellement en alternance chez AI Group, où je développe des outils de chiffrage et d'automatisation de reporting. Mes missions incluent également la conception d'un agent conversationnel. En parallèle, je construis mes propres pipelines de machine learning — scoring de risque client, classification d'images pour le contrôle qualité — de la donnée brute jusqu'au modèle évalué."
+    },
+    "skills": {
+      "label": "Compétences",
+      "title": "Ce que je <em>maîtrise</em>",
+      "groups": {
+        "dev": { "title": "Développement" },
+        "ai": { "title": "IA & Machine Learning" },
+        "tools": { "title": "Outils & Data" }
+      },
+      "items": {
+        "visionOpencv": "Vision par ordinateur (OpenCV)"
+      }
+    },
+    "timeline": {
+      "label": "Parcours",
+      "title": "Mon <em>histoire</em>",
+      "education": {
+        "columnTitle": "🎓 Formations",
+        "items": [
+          {
+            "date": "Mars 2026 — aujourd'hui",
+            "title": "Bachelor Informatique — ETNA",
+            "description": "Spécialisation Intelligence Artificielle. Python, Vue.js, React, Angular, Docker."
+          },
+          {
+            "date": "Mars 2024 — Janvier 2026",
+            "title": "Cycle Préparatoire — ESAIP Angers",
+            "description": "Fondamentaux scientifiques : mathématiques, algorithmique, physique."
+          },
+          {
+            "date": "Septembre 2022 — Février 2023",
+            "title": "Première année de Médecine Générale — Faculté des Sciences de la Santé de Lomé (Togo)",
+            "description": "Année accomplie. Stage en maternité (débuté). Cette expérience a développé ma rigueur et ma capacité à analyser des situations complexes."
+          }
+        ]
+      },
+      "experience": {
+        "columnTitle": "💼 Expériences",
+        "items": [
+          {
+            "date": "Octobre 2024 - Octobre 2025",
+            "title": "Équipière polyvalente — Burger King Angers",
+            "description": "Réactivité, travail en équipe et gestion du stress en environnement dynamique."
+          },
+          {
+            "date": "Juin 2024 - Septembre 2024",
+            "title": "Employée et stagiaire en Vente — Jacqueline RIU Angers",
+            "description": "Vente, Encaissement, Merchandising, Conseil client, Ouverture et fermeture de la caisse."
+          }
+        ]
+      }
+    },
+    "interests": {
+      "label": "Au-delà du code",
+      "title": "Ce qui me <em>passionne</em>",
+      "items": [
+        { "title": "Guitare", "description": "En apprentissage, la musique est pour moi un espace de créativité et de liberté." },
+        { "title": "Design graphique", "description": "Création visuelle, identité de marque et mise en page — l'esthétique au service du message." },
+        { "title": "Photographie", "description": "Capturer des instants, jouer avec la lumière et raconter des histoires en images." },
+        { "title": "Tricot & Crochet", "description": "La patience et la précision du tricot comme métaphore du code — chaque maille compte." },
+        { "title": "Peinture", "description": "Expression artistique libre, mélange de couleurs et d'émotions sur toile." },
+        { "title": "Voyage", "description": "Ghana, Bénin, Côte d'Ivoire — explorer d'autres cultures nourrit ma créativité et mon ouverture d'esprit." }
+      ]
+    }
+  },
+  "portfolio": {
+    "header": {
+      "label": "Mes réalisations",
+      "title": "Portfolio"
+    },
+    "carousel": {
+      "viewGithub": "Voir sur GitHub →"
+    },
+    "projects": {
+      "mln": {
+        "badge": "Machine Learning",
+        "title": "Scoring d'incidents clients",
+        "description": "Prédire le risque d'incident client à partir de données réelles : nettoyage, séparation entraînement/validation/test et modèles de classification avec scikit-learn.",
+        "edge": "🔗 Perspective Edge : la rigueur nécessaire pour qu'un modèle reste fiable une fois embarqué sur un robot."
+      },
+      "vision": {
+        "badge": "Vision par ordinateur",
+        "title": "Contrôle qualité visuel",
+        "description": "Classer automatiquement des pièces industrielles (conforme ou défaut) à partir d'images, avec OpenCV et scikit-learn.",
+        "edge": "🔗 Perspective Edge : le même principe qu'une caméra intelligente qui doit décider seule, en temps réel."
+      },
+      "vrt": {
+        "badge": "Virtualisation",
+        "title": "Labo de virtualisation & conteneurs",
+        "description": "Installation et mise en réseau de plusieurs systèmes (VMs, virtualisation imbriquée, conteneurs Docker) pour comprendre comment une application est hébergée."
+      },
+      "tdd": {
+        "badge": "Tests logiciels",
+        "title": "Tests & qualité d'une API",
+        "description": "Analyse de risques et écriture de tests automatisés (Jest) sur une API existante, avec détection de plusieurs bugs métier réels."
+      },
+      "dvc": {
+        "badge": "C",
+        "title": "Réimplémentation de la commande ls",
+        "description": "Recréer la commande Unix ls en langage C, avec gestion manuelle de la mémoire et tests de conformité face à l'original."
+      },
+      "python": {
+        "badge": "Python",
+        "title": "Jeu interactif",
+        "description": "Application de jeu complète en Python avec logique algorithmique et POO."
+      },
+      "biblio": {
+        "badge": "Web + SQL",
+        "title": "Gestion de bibliothèque",
+        "description": "Application web complète avec base de données, modélisation UML et SQL."
+      },
+      "vue": {
+        "badge": "Vue.js",
+        "title": "App Vue.js",
+        "description": "Application frontend moderne avec TypeScript, CRUD complet et Vitest."
+      },
+      "react": {
+        "badge": "React",
+        "title": "App React",
+        "description": "Application React avec TypeScript, hooks et React Router."
+      },
+      "angular": {
+        "badge": "Angular",
+        "title": "App Angular",
+        "description": "Application Angular avec composants, routing et architecture modulaire."
+      },
+      "docker": {
+        "badge": "Docker",
+        "title": "Conteneurisation",
+        "description": "Gestion de conteneurs Docker, Dockerfiles et déploiement."
+      },
+      "p2b": {
+        "badge": "React + Node.js",
+        "title": "P2B – Plateforme de location",
+        "description": "Application web complète de location de logements (type Airbnb) avec backend, interface utilisateur et base de données. Projet de groupe."
+      }
+    },
+    "contact": {
+      "label": "Me contacter",
+      "title": "Travaillons ensemble",
+      "description": "Un projet, une question, une opportunité ? Je suis disponible.",
+      "form": {
+        "nameLabel": "Nom",
+        "namePlaceholder": "Votre nom",
+        "emailLabel": "Email",
+        "emailPlaceholder": "votre@email.com",
+        "messageLabel": "Message",
+        "messagePlaceholder": "Votre message...",
+        "submit": "Envoyer le message"
+      }
+    }
+  }
+}
