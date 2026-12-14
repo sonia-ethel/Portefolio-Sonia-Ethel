@@ -1,32 +1,32 @@
-<svg viewBox="0 0 710 322" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="barTitle">
+<svg viewBox="0 0 750 372" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="barTitle">
 <title id="barTitle">Recall by segment (test set)</title>
-<text x="355.0" y="28" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#1a1a1a">Recall by segment (test set)</text>
-<text x="210" y="73.0" text-anchor="end" font-family="Inter, sans-serif" font-size="13" fill="#1a1a1a">Global</text>
-<rect x="220" y="56" width="420" height="20" fill="#e5e5e5"/>
-<rect x="220" y="56" width="277.6" height="20" fill="#14b8a6"/>
-<text x="650" y="73.0" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">0.661</text>
-<text x="210" y="109.0" text-anchor="end" font-family="Inter, sans-serif" font-size="13" fill="#1a1a1a">Software v3.4</text>
-<rect x="220" y="92" width="420" height="20" fill="#e5e5e5"/>
-<rect x="220" y="92" width="375.1" height="20" fill="#14b8a6"/>
-<text x="650" y="109.0" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">0.893</text>
-<text x="210" y="145.0" text-anchor="end" font-family="Inter, sans-serif" font-size="13" fill="#1a1a1a">Software v4.0</text>
-<rect x="220" y="128" width="420" height="20" fill="#e5e5e5"/>
-<rect x="220" y="128" width="112.1" height="20" fill="#c0392b"/>
-<text x="650" y="145.0" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">0.267</text>
-<text x="210" y="181.0" text-anchor="end" font-family="Inter, sans-serif" font-size="13" fill="#1a1a1a">Enterprise segment</text>
-<rect x="220" y="164" width="420" height="20" fill="#e5e5e5"/>
-<rect x="220" y="164" width="380.1" height="20" fill="#14b8a6"/>
-<text x="650" y="181.0" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">0.905</text>
-<text x="210" y="217.0" text-anchor="end" font-family="Inter, sans-serif" font-size="13" fill="#1a1a1a">Individual segment</text>
-<rect x="220" y="200" width="420" height="20" fill="#e5e5e5"/>
-<rect x="220" y="200" width="164.2" height="20" fill="#c0392b"/>
-<text x="650" y="217.0" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">0.391</text>
-<text x="210" y="253.0" text-anchor="end" font-family="Inter, sans-serif" font-size="13" fill="#1a1a1a">2+ tickets / 90d</text>
-<rect x="220" y="236" width="420" height="20" fill="#e5e5e5"/>
-<rect x="220" y="236" width="346.1" height="20" fill="#14b8a6"/>
-<text x="650" y="253.0" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">0.824</text>
-<text x="210" y="289.0" text-anchor="end" font-family="Inter, sans-serif" font-size="13" fill="#1a1a1a">0-1 ticket / 90d</text>
-<rect x="220" y="272" width="420" height="20" fill="#e5e5e5"/>
-<rect x="220" y="272" width="143.6" height="20" fill="#c0392b"/>
-<text x="650" y="289.0" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">0.342</text>
+<text x="375.0" y="32" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="600" fill="#1a1a1a">Recall by segment (test set)</text>
+<text x="240" y="85.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Global</text>
+<rect x="250" y="66" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="66" width="277.6" height="22" fill="#14b8a6"/>
+<text x="680" y="85.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0.661</text>
+<text x="240" y="127.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Software v3.4</text>
+<rect x="250" y="108" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="108" width="375.1" height="22" fill="#14b8a6"/>
+<text x="680" y="127.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0.893</text>
+<text x="240" y="169.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Software v4.0</text>
+<rect x="250" y="150" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="150" width="112.1" height="22" fill="#c0392b"/>
+<text x="680" y="169.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0.267</text>
+<text x="240" y="211.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Mid-sized companies</text>
+<rect x="250" y="192" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="192" width="380.1" height="22" fill="#14b8a6"/>
+<text x="680" y="211.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0.905</text>
+<text x="240" y="253.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Individual customers</text>
+<rect x="250" y="234" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="234" width="164.2" height="22" fill="#c0392b"/>
+<text x="680" y="253.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0.391</text>
+<text x="240" y="295.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">2+ tickets / 90d</text>
+<rect x="250" y="276" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="276" width="346.1" height="22" fill="#14b8a6"/>
+<text x="680" y="295.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0.824</text>
+<text x="240" y="337.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">0-1 ticket / 90d</text>
+<rect x="250" y="318" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="318" width="143.6" height="22" fill="#c0392b"/>
+<text x="680" y="337.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0.342</text>
 </svg>

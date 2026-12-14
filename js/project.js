@@ -60,7 +60,7 @@ function renderProject(dict, lang, data) {
       tile.className = 'stat-tile';
       const value = document.createElement('span');
       value.className = 'stat-value';
-      value.textContent = stat.value;
+      value.textContent = lang === 'en' ? stat.valueEn : stat.valueFr;
       const label = document.createElement('span');
       label.className = 'stat-label';
       label.textContent = getTranslation(dict, stat.labelKey) || '';

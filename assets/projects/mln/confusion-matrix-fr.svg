@@ -1,16 +1,16 @@
-<svg viewBox="0 0 570 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="cmTitle">
+<svg viewBox="0 0 575 314" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="cmTitle">
 <title id="cmTitle">Matrice de confusion (test, 900 clients)</title>
-<text x="285.0" y="30" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#1a1a1a">Matrice de confusion (test, 900 clients)</text>
-<text x="260.0" y="58" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#777777">Prédit négatif</text>
-<text x="440.0" y="58" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#777777">Prédit positif</text>
-<text x="158" y="125.0" text-anchor="end" dominant-baseline="middle" font-family="Inter, sans-serif" font-size="13" fill="#777777">Réel négatif</text>
-<text x="158" y="235.0" text-anchor="end" dominant-baseline="middle" font-family="Inter, sans-serif" font-size="13" fill="#777777">Réel positif</text>
-<rect x="170" y="70" width="176" height="106" fill="#e9e5db" stroke="#e5e5e5"/>
-<text x="258.0" y="133.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#1a1a1a">557</text>
-<rect x="350" y="70" width="176" height="106" fill="#f3dede" stroke="#e5e5e5"/>
-<text x="438.0" y="133.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#1a1a1a">216</text>
-<rect x="170" y="180" width="176" height="106" fill="#f3dede" stroke="#e5e5e5"/>
-<text x="258.0" y="243.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#1a1a1a">43</text>
-<rect x="350" y="180" width="176" height="106" fill="#14b8a633" stroke="#e5e5e5"/>
-<text x="438.0" y="243.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#1a1a1a">84</text>
+<text x="287.5" y="32" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="600" fill="#1a1a1a">Matrice de confusion (test, 900 clients)</text>
+<text x="265.0" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-size="17" fill="#777777">Prédit négatif</text>
+<text x="445.0" y="62" text-anchor="middle" font-family="Inter, sans-serif" font-size="17" fill="#777777">Prédit positif</text>
+<text x="163" y="131.0" text-anchor="end" dominant-baseline="middle" font-family="Inter, sans-serif" font-size="17" fill="#777777">Réel négatif</text>
+<text x="163" y="241.0" text-anchor="end" dominant-baseline="middle" font-family="Inter, sans-serif" font-size="17" fill="#777777">Réel positif</text>
+<rect x="175" y="76" width="176" height="106" fill="#e9e5db" stroke="#e5e5e5"/>
+<text x="263.0" y="140.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#1a1a1a">557</text>
+<rect x="355" y="76" width="176" height="106" fill="#f3dede" stroke="#e5e5e5"/>
+<text x="443.0" y="140.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#1a1a1a">216</text>
+<rect x="175" y="186" width="176" height="106" fill="#f3dede" stroke="#e5e5e5"/>
+<text x="263.0" y="250.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#1a1a1a">43</text>
+<rect x="355" y="186" width="176" height="106" fill="#14b8a633" stroke="#e5e5e5"/>
+<text x="443.0" y="250.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="36" font-weight="700" fill="#1a1a1a">84</text>
 </svg>
