@@ -1,0 +1,149 @@
+{
+  "_comment": "Données structurées par projet. Les textes (problème, démarche, limites) vivent dans locales/fr.json et locales/en.json, sous portfolio.projects.<slug>.detail. Pour ajouter un projet : une entrée ici + une entrée i18n avec la même clé.",
+  "projects": [
+    {
+      "slug": "mln",
+      "icon": "🤖",
+      "color": "#14b8a6",
+      "github": "https://github.com/sonia-ethel/AIL-MLN3-Machine-Learning",
+      "tech": ["Python", "pandas", "numpy", "scikit-learn", "matplotlib"],
+      "stats": [
+        { "value": "6 000", "labelKey": "portfolio.projects.mln.detail.stats.clients" },
+        { "value": "0,661", "labelKey": "portfolio.projects.mln.detail.stats.recall" },
+        { "value": "0,393", "labelKey": "portfolio.projects.mln.detail.stats.f1" },
+        { "value": "× 2,6", "labelKey": "portfolio.projects.mln.detail.stats.aucpr" }
+      ],
+      "figures": [
+        {
+          "srcFr": "assets/projects/mln/confusion-matrix-fr.svg",
+          "srcEn": "assets/projects/mln/confusion-matrix-en.svg",
+          "type": "svg",
+          "captionKey": "portfolio.projects.mln.detail.figures.confusion"
+        },
+        {
+          "srcFr": "assets/projects/mln/segment-recall-fr.svg",
+          "srcEn": "assets/projects/mln/segment-recall-en.svg",
+          "type": "svg",
+          "captionKey": "portfolio.projects.mln.detail.figures.segment"
+        }
+      ]
+    },
+    {
+      "slug": "vision",
+      "icon": "🔍",
+      "color": "#a855f7",
+      "github": "https://github.com/sonia-ethel/AIL-IMG3-Vision",
+      "tech": ["Python", "OpenCV", "Pillow", "scikit-learn", "pandas", "numpy", "Jupyter Notebook"],
+      "stats": [
+        { "value": "≈ 1 000", "labelKey": "portfolio.projects.vision.detail.stats.images" },
+        { "value": "0,847", "labelKey": "portfolio.projects.vision.detail.stats.f1macro" },
+        { "value": "49 / 50", "labelKey": "portfolio.projects.vision.detail.stats.defects" },
+        { "value": "2", "labelKey": "portfolio.projects.vision.detail.stats.cameras" }
+      ],
+      "figures": [
+        {
+          "srcFr": "assets/projects/vision/planche_reussites_test.jpg",
+          "srcEn": "assets/projects/vision/planche_reussites_test.jpg",
+          "type": "image",
+          "captionKey": "portfolio.projects.vision.detail.figures.success"
+        },
+        {
+          "srcFr": "assets/projects/vision/planche_echecs_test.jpg",
+          "srcEn": "assets/projects/vision/planche_echecs_test.jpg",
+          "type": "image",
+          "captionKey": "portfolio.projects.vision.detail.figures.errors"
+        }
+      ]
+    },
+    {
+      "slug": "vrt",
+      "icon": "🖥️",
+      "color": "#6366f1",
+      "github": "https://github.com/sonia-ethel/TIC-VRT3-Virtualisation",
+      "tech": ["VMs", "Virtualisation imbriquée", "Docker", "Réseau"],
+      "stats": [],
+      "figures": []
+    },
+    {
+      "slug": "tdd",
+      "icon": "✅",
+      "color": "#f97316",
+      "github": "https://github.com/sonia-ethel/TIC-TDD3-Tests",
+      "tech": ["Jest", "Tests automatisés", "API"],
+      "stats": [],
+      "figures": []
+    },
+    {
+      "slug": "dvc",
+      "icon": "⚙️",
+      "color": "#84cc16",
+      "github": "https://github.com/sonia-ethel/TIC-DVC3-DevOps",
+      "tech": ["C", "Gestion manuelle de la mémoire", "Unix"],
+      "stats": [],
+      "figures": []
+    },
+    {
+      "slug": "python",
+      "icon": "🐍",
+      "color": "#3b82f6",
+      "github": "https://github.com/sonia-ethel/Projets-ETNA",
+      "tech": ["Python", "POO", "Algorithmique"],
+      "stats": [],
+      "figures": []
+    },
+    {
+      "slug": "biblio",
+      "icon": "📚",
+      "color": "#8b5cf6",
+      "github": "https://github.com/sonia-ethel/Projets-ETNA",
+      "tech": ["SQL", "UML", "Base de données"],
+      "stats": [],
+      "figures": []
+    },
+    {
+      "slug": "vue",
+      "icon": "💚",
+      "color": "#10b981",
+      "github": "https://github.com/sonia-ethel/Projets-ETNA/tree/main/Semaine-1-Jour-5-Soutenance",
+      "tech": ["Vue.js", "TypeScript", "Vitest"],
+      "stats": [],
+      "figures": []
+    },
+    {
+      "slug": "react",
+      "icon": "⚛️",
+      "color": "#06b6d4",
+      "github": "https://github.com/sonia-ethel/Projets-ETNA/tree/main/Semaine-2-Jour-3-Soutenance",
+      "tech": ["React", "TypeScript", "React Router"],
+      "stats": [],
+      "figures": []
+    },
+    {
+      "slug": "angular",
+      "icon": "🅰️",
+      "color": "#ef4444",
+      "github": "https://github.com/sonia-ethel/Projets-ETNA/tree/main/Semaine-3-Jour-3-Soutenance",
+      "tech": ["Angular", "Routing", "Architecture modulaire"],
+      "stats": [],
+      "figures": []
+    },
+    {
+      "slug": "docker",
+      "icon": "🐳",
+      "color": "#0ea5e9",
+      "github": "https://github.com/sonia-ethel/Projets-ETNA/tree/main/Semaine-5-Jour-3-Soutenance",
+      "tech": ["Docker", "Dockerfiles", "Déploiement"],
+      "stats": [],
+      "figures": []
+    },
+    {
+      "slug": "p2b",
+      "icon": "🏠",
+      "color": "#f59e0b",
+      "github": null,
+      "tech": ["React", "Node.js", "Base de données"],
+      "stats": [],
+      "figures": []
+    }
+  ]
+}

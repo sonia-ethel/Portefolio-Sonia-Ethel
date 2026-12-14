@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title id="pageTitle">Projet | Portfolio Sonia-Ethel</title>
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-outline" id="cursorOutline"></div>
+  <header>
+    <nav>
+      <div class="nav-logo">
+        <a href="index.html" data-i18n="nav.logo">MonPortfolio</a>
+      </div>
+      <ul class="nav-links">
+        <li><a href="index.html" data-i18n="nav.home">Accueil</a></li>
+        <li><a href="about.html" data-i18n="nav.about">À propos</a></li>
+        <li><a href="portfolio.html" class="active" data-i18n="nav.portfolio">Portfolio</a></li>
+        <li><a href="portfolio.html#contact" class="nav-contact" data-i18n="nav.contact">Contacter</a></li>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" class="lang-btn" data-lang="fr">FR</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+        </div>
+        <button id="theme-toggle" class="theme-btn">🌙</button>
+      </ul>
+      <button class="burger-btn" id="burgerBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+  <!-- MENU MOBILE -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html" data-i18n="nav.home">Accueil</a>
+    <a href="about.html" data-i18n="nav.about">À propos</a>
+    <a href="portfolio.html" class="active" data-i18n="nav.portfolio">Portfolio</a>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" class="lang-btn" data-lang="fr">FR</button>
+      <button type="button" class="lang-btn" data-lang="en">EN</button>
+    </div>
+  </div>
+
+  <main>
+    <section class="project-detail">
+      <a href="portfolio.html" class="project-back" data-i18n="project.back">← Retour au portfolio</a>
+
+      <div id="projectNotFound" class="project-not-found" hidden>
+        <p data-i18n="project.notFound">Projet introuvable.</p>
+      </div>
+
+      <div id="projectContent" class="project-content" hidden>
+        <div class="project-hero">
+          <span class="project-badge" id="projectBadge"></span>
+          <h1 class="project-title" id="projectTitle"></h1>
+          <p class="project-description" id="projectDescription"></p>
+        </div>
+
+        <div class="project-section">
+          <h2 class="project-section-title" data-i18n="project.problemLabel">Le problème</h2>
+          <p class="project-problem" id="projectProblem"></p>
+        </div>
+
+        <div class="project-section">
+          <h2 class="project-section-title" data-i18n="project.approachLabel">La démarche</h2>
+          <ol class="project-steps" id="projectSteps"></ol>
+        </div>
+
+        <div class="project-section" id="projectStatsSection" hidden>
+          <h2 class="project-section-title" data-i18n="project.statsLabel">Chiffres clés</h2>
+          <div class="project-stats" id="projectStats"></div>
+        </div>
+
+        <div class="project-section" id="projectFiguresSection" hidden>
+          <h2 class="project-section-title" data-i18n="project.figuresLabel">Résultats en image</h2>
+          <div class="project-figures" id="projectFigures"></div>
+        </div>
+
+        <div class="project-section">
+          <h2 class="project-section-title" data-i18n="project.limitsLabel">Limites</h2>
+          <ul class="project-limits" id="projectLimits"></ul>
+        </div>
+
+        <div class="project-section">
+          <h2 class="project-section-title" data-i18n="project.techLabel">Technologies</h2>
+          <div class="project-tech" id="projectTech"></div>
+        </div>
+
+        <div class="project-github" id="projectGithub"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <span class="footer-logo">Sonia-Ethel<span class="footer-dot">.</span></span>
+        <p class="footer-tagline" data-i18n="footer.tagline">Étudiante en IA & Big Data — ETNA 2026</p>
+      </div>
+      <div class="footer-links">
+        <a href="index.html" data-i18n="footer.home">Accueil</a>
+        <a href="about.html" data-i18n="footer.about">À propos</a>
+        <a href="portfolio.html" data-i18n="footer.portfolio">Portfolio</a>
+      </div>
+      <div class="footer-socials">
+        <a href="https://github.com/Sonia-Ethel" target="_blank" data-i18n="footer.github">GitHub</a>
+        <a href="https://www.linkedin.com/in/sonia-ethelmontchon" target="_blank" data-i18n="footer.linkedin">LinkedIn</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p data-i18n="footer.copyright">© 2026 Sonia-Ethel Montchon — Tous droits réservés</p>
+    </div>
+  </footer>
+  <button class="scroll-top" id="scrollTop" data-i18n-attr="title:common.scrollTop" title="Retour en haut">↑</button>
+
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/project.js"></script>
+</body>
+</html>
