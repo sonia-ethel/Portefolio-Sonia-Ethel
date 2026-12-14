@@ -182,8 +182,8 @@
     "hero": {
       "label": "About",
       "role": "AI & Big Data Student — ETNA",
-      "bio": "Étudiante en Bachelor Informatique à l'ETNA, spécialisée en Intelligence Artificielle et Big Data. Je suis actuellement en alternance chez AI Group, où je développe des outils de chiffrage et d'automatisation de reporting. Mes missions incluent également la conception d'un agent conversationnel. En parallèle, je construis mes propres pipelines de machine learning — scoring de risque client, classification d'images pour le contrôle qualité — de la donnée brute jusqu'au modèle évalué. [TODO EN]",
-      "cvButton": "Télécharger mon CV (PDF) [TODO EN]"
+      "bio": "Computer Science Bachelor's student at ETNA, specialized in Artificial Intelligence and Big Data. I am currently in a work-study program at AI Group, where I develop cost-estimation and reporting-automation tools. My missions also include designing a conversational agent. Alongside this, I build my own machine learning pipelines (customer risk scoring, image classification for quality control), from raw data to evaluated model.",
+      "cvButton": "Download my CV (PDF)"
     },
     "skills": {
       "label": "Skills",
@@ -220,9 +220,9 @@
             "description": "Scientific fundamentals: mathematics, algorithmics, physics."
           },
           {
-            "date": "September 2022 — February 2023",
-            "title": "First year of General Medicine — Faculty of Health Sciences of Lomé (Togo)",
-            "description": "Year completed. Maternity ward internship (started). This experience built my rigor and my ability to analyze complex situations."
+            "date": "September 2022 — March 2024",
+            "title": "Medical studies — Faculty of Health Sciences, Lomé (Togo)",
+            "description": "First year completed, second year started, then a switch to computer science. Maternity ward internship (started). This experience built my rigor and my ability to analyze complex situations."
           }
         ]
       },
@@ -285,233 +285,233 @@
       "mln": {
         "badge": "Machine Learning",
         "title": "Client incident scoring",
-        "description": "Prédire le risque d'incident client à partir de données réelles : nettoyage, séparation entraînement/validation/test et modèles de classification avec scikit-learn. [TODO EN]",
-        "edge": "🔗 Perspective Edge : la rigueur nécessaire pour qu'un modèle reste fiable une fois embarqué sur un robot. [TODO EN]",
+        "description": "Predicting customer incident risk from real data: cleaning, train/validation/test split and classification models with scikit-learn.",
+        "edge": "🔗 Edge perspective: the rigor needed for a model to stay reliable once deployed on a robot.",
         "detail": {
-          "problem": "Le support client découvre aujourd'hui les incidents après coup, sans moyen de prioriser les comptes à risque. L'objectif est de produire un score de risque d'incident à 30 jours pour décider quels clients contacter en priorité. [TODO EN]",
+          "problem": "Today, customer support discovers incidents after the fact, with no way to prioritize at-risk accounts. The goal is to produce a 30-day incident risk score to decide which customers to contact first.",
           "steps": [
-            "Audit et nettoyage des données : suppression des doublons stricts et des codes de remplissage déguisés en valeurs réelles. [TODO EN]",
-            "Séparation stratifiée du jeu en entraînement, validation et test (70/15/15), fixée avant tout traitement. [TODO EN]",
-            "Comparaison de plusieurs modèles (régression logistique, forêt aléatoire) avec validation croisée. [TODO EN]",
-            "Calibration des probabilités pour qu'elles reflètent le vrai taux d'incident. [TODO EN]",
-            "Analyse des erreurs par segment de clientèle pour repérer les angles morts du modèle. [TODO EN]"
+            "Data audit and cleaning: removal of exact duplicates and of placeholder codes disguised as real values.",
+            "Stratified split into training, validation and test sets (70/15/15), fixed before any processing.",
+            "Comparison of several models (logistic regression, random forest) with cross-validation.",
+            "Probability calibration so that scores reflect the true incident rate.",
+            "Error analysis by customer segment to identify the model's blind spots."
           ],
           "stats": {
-            "clients": "Clients après nettoyage [TODO EN]",
-            "recall": "Rappel (test) [TODO EN]",
-            "f1": "F1 (test) [TODO EN]",
-            "aucpr": "Mieux que le hasard (AUC-PR) [TODO EN]"
+            "clients": "Customers after cleaning",
+            "recall": "Recall (test)",
+            "f1": "F1 (test)",
+            "aucpr": "Better than chance (PR-AUC)"
           },
           "figures": {
-            "confusion": "Matrice de confusion sur le jeu de test (900 clients, 127 incidents réels). [TODO EN]",
-            "segment": "Rappel par segment : le modèle détecte beaucoup mieux les incidents des gros clients actifs que ceux des petits clients discrets. [TODO EN]"
+            "confusion": "Confusion matrix on the test set (900 customers, 127 actual incidents).",
+            "segment": "Recall by segment: the model detects incidents among large, active customers much better than among small, low-activity ones."
           },
           "limits": [
-            "Rappel faible sur certains segments : 0,27 sur la version logicielle 4.0 (contre 0,89 sur la 3.4), 0,39 pour les clients Particuliers (0,91 pour les ETI). [TODO EN]",
-            "Modèle linéaire, il ne capte pas les interactions entre variables. [TODO EN]",
-            "Probabilités brutes non calibrées à la base ; celles livrées ont été recalibrées séparément. [TODO EN]",
-            "Validé uniquement sur une population et une période données, sans validation dans le temps. [TODO EN]"
+            "Low recall on some segments: 0.27 on software version 4.0 (vs. 0.89 on 3.4), 0.39 for individual customers (0.91 for mid-sized companies).",
+            "Linear model: it does not capture interactions between variables.",
+            "Raw probabilities were not calibrated at first; the delivered ones were recalibrated separately.",
+            "Validated only on one population and one period, with no validation over time."
           ]
         }
       },
       "vision": {
         "badge": "Computer Vision",
         "title": "Visual quality control",
-        "description": "Classer automatiquement des pièces industrielles (conforme ou défaut) à partir d'images, avec OpenCV et scikit-learn. [TODO EN]",
-        "edge": "🔗 Perspective Edge : le même principe qu'une caméra intelligente qui doit décider seule, en temps réel. [TODO EN]",
+        "description": "Automatically classifying industrial parts (conforming or defective) from images, with OpenCV and scikit-learn.",
+        "edge": "🔗 Edge perspective: the same principle as a smart camera that must decide on its own, in real time.",
         "detail": {
-          "problem": "Le contrôle qualité d'un joint torique repose sur la vérification visuelle d'un opérateur pour chaque pièce. L'objectif est de classer automatiquement chaque image en conforme ou en défaut, pour que l'opérateur ne vérifie plus que les cas douteux. [TODO EN]",
+          "problem": "Quality control of an O-ring relies on an operator visually checking every part. The goal is to automatically classify each image as conforming or defective, so that the operator only reviews doubtful cases.",
           "steps": [
-            "Inspection des 1020 images annotées : détection d'étiquettes contredites par leur boîte, de doublons et de fichiers manquants. [TODO EN]",
-            "Analyse de biais matériel : la caméra 2 s'est révélée deux fois plus sombre et plus bruitée que la caméra 1. [TODO EN]",
-            "Choix d'une classification en 5 classes plutôt qu'une détection, faute d'annotations fiables au pixel près. [TODO EN]",
-            "Construction de 4 descripteurs faits main (allongement, continuité, éclat, sombreur) et régression logistique. [TODO EN]",
-            "Relecture visuelle systématique des erreurs, par caméra, plutôt qu'un simple score global. [TODO EN]"
+            "Inspection of the 1,020 annotated images: detection of labels contradicted by their bounding box, duplicates and missing files.",
+            "Hardware bias analysis: camera 2 turned out to be twice as dark and noisier than camera 1.",
+            "Choice of a 5-class classification rather than detection, since no reliable pixel-level annotations were available.",
+            "Design of 4 hand-crafted features (elongation, continuity, brightness, darkness) and logistic regression.",
+            "Systematic visual review of errors, camera by camera, rather than a single overall score."
           ],
           "stats": {
-            "images": "Images annotées [TODO EN]",
-            "f1macro": "F1 macro (test) [TODO EN]",
-            "defects": "Défauts détectés [TODO EN]",
-            "cameras": "Caméras évaluées séparément [TODO EN]"
+            "images": "Annotated images",
+            "f1macro": "Macro F1 (test)",
+            "defects": "Defects detected",
+            "cameras": "Cameras evaluated separately"
           },
           "figures": {
-            "success": "Exemples bien classés du jeu de test, par classe et par caméra. [TODO EN]",
-            "errors": "Exemples mal classés du jeu de test : la plupart viennent du biais de la caméra 2. [TODO EN]"
+            "success": "Correctly classified test examples, by class and by camera.",
+            "errors": "Misclassified test examples: most of them come from camera 2's bias."
           },
           "limits": [
-            "Chaque image est une seule vue de la pièce : un défaut sur la face non photographiée échappe au contrôle. [TODO EN]",
-            "Biais caméra : la caméra 2 produit plus de fausses alertes (10 sur 49 images) mais ne rate aucun défaut. [TODO EN]",
-            "Les taches claires sont mal reconnues, le descripteur ne capte que les zones plus sombres que l'anneau. [TODO EN]",
-            "Validé hors ligne sur des images déjà prises, pas encore sur un flux caméra en direct. [TODO EN]"
+            "Each image shows only one side of the part: a defect on the unphotographed side goes undetected.",
+            "Camera bias: camera 2 produces more false alarms (10 out of 49 images) but misses no defect.",
+            "Light stains are poorly recognized: the feature only captures areas darker than the ring.",
+            "Validated offline on previously captured images, not yet on a live camera feed."
           ]
         }
       },
       "vrt": {
         "badge": "Virtualization",
         "title": "Virtualization & containers lab",
-        "description": "Installation et mise en réseau de plusieurs systèmes (VMs, virtualisation imbriquée, conteneurs Docker) pour comprendre comment une application est hébergée. [TODO EN]",
+        "description": "Installing and networking several systems (VMs, nested virtualization, Docker containers) to understand how an application is hosted.",
         "detail": {
-          "problem": "Comprendre comment une application est réellement hébergée demande de manipuler soi-même des machines virtuelles et des conteneurs, pas seulement d'en lire la théorie. L'objectif de ce labo est de construire et mettre en réseau plusieurs systèmes pour voir ces couches en pratique. [TODO EN]",
+          "problem": "Understanding how an application is actually hosted requires working hands-on with virtual machines and containers, not just reading the theory. The goal of this lab was to build and network several systems to see these layers in practice.",
           "steps": [
-            "Installation de plusieurs machines virtuelles. [TODO EN]",
-            "Mise en place de la virtualisation imbriquée. [TODO EN]",
-            "Déploiement de conteneurs Docker sur ces machines. [TODO EN]",
-            "Mise en réseau de l'ensemble des systèmes. [TODO EN]"
+            "Installation of several virtual machines.",
+            "Setting up nested virtualization.",
+            "Deployment of Docker containers on these machines.",
+            "Networking all the systems together."
           ],
           "limits": [
-            "Labo pédagogique mené sur un poste personnel, pas sur une infrastructure de production. [TODO EN]"
+            "Educational lab run on a personal computer, not on production infrastructure."
           ]
         }
       },
       "tdd": {
         "badge": "Software Testing",
         "title": "API testing & quality",
-        "description": "Analyse de risques et écriture de tests automatisés (Jest) sur une API existante, avec détection de plusieurs bugs métier réels. [TODO EN]",
+        "description": "Risk analysis and automated tests (Jest) on an existing API, uncovering several real business bugs.",
         "detail": {
-          "problem": "Une API existante peut sembler fonctionner alors qu'elle cache des bugs métier non détectés. L'objectif était d'analyser les risques puis d'écrire des tests automatisés pour les révéler. [TODO EN]",
+          "problem": "An existing API can seem to work while hiding undetected business bugs. The goal was to analyze the risks, then write automated tests to reveal them.",
           "steps": [
-            "Analyse de risques de l'API existante. [TODO EN]",
-            "Écriture de tests automatisés avec Jest. [TODO EN]",
-            "Exécution des tests et détection de plusieurs bugs métier réels. [TODO EN]",
-            "Documentation des anomalies trouvées. [TODO EN]"
+            "Risk analysis of the existing API.",
+            "Writing automated tests with Jest.",
+            "Running the tests and detecting several real business bugs.",
+            "Documenting the anomalies found."
           ],
           "limits": [
-            "Tests écrits sur une API pédagogique fournie, pas sur un système en production. [TODO EN]"
+            "Tests written on an educational API provided for the course, not on a production system."
           ]
         }
       },
       "dvc": {
         "badge": "C",
         "title": "Reimplementing the ls command",
-        "description": "Recréer la commande Unix ls en langage C, avec gestion manuelle de la mémoire et tests de conformité face à l'original. [TODO EN]",
+        "description": "Recreating the Unix ls command in C, with manual memory management and conformance tests against the original.",
         "detail": {
-          "problem": "Réimplémenter un outil Unix aussi simple en apparence que ls oblige à comprendre ce qu'il fait réellement, options et cas limites compris. L'objectif était de le recréer en C avec une gestion manuelle de la mémoire. [TODO EN]",
+          "problem": "Reimplementing a Unix tool as seemingly simple as ls forces you to understand what it really does, including its options and edge cases. The goal was to recreate it in C with manual memory management.",
           "steps": [
-            "Étude du comportement de la commande ls originale. [TODO EN]",
-            "Implémentation en langage C. [TODO EN]",
-            "Gestion manuelle de la mémoire (allocation, libération). [TODO EN]",
-            "Tests de conformité face à la commande originale. [TODO EN]"
+            "Study of the original ls command's behavior.",
+            "Implementation in C.",
+            "Manual memory management (allocation and freeing).",
+            "Conformance tests against the original command."
           ],
           "limits": [
-            "Se concentre sur les options et cas testés face à l'original, ne couvre pas l'intégralité des options de ls. [TODO EN]"
+            "Focuses on the options and cases tested against the original; does not cover every ls option."
           ]
         }
       },
       "python": {
         "badge": "Python",
         "title": "Interactive game",
-        "description": "Application de jeu complète en Python avec logique algorithmique et POO. [TODO EN]",
+        "description": "A complete game application in Python, using algorithmic logic and OOP.",
         "detail": {
-          "problem": "Construire un jeu interactif complet est un bon moyen de mettre en pratique la logique algorithmique et la programmation orientée objet au-delà d'exercices isolés. [TODO EN]",
+          "problem": "Building a complete interactive game is a good way to practice algorithmic logic and object-oriented programming beyond isolated exercises.",
           "steps": [
-            "Conception des règles et de la logique du jeu. [TODO EN]",
-            "Modélisation orientée objet des éléments du jeu. [TODO EN]",
-            "Implémentation de la boucle de jeu interactive. [TODO EN]",
-            "Tests manuels et ajustements. [TODO EN]"
+            "Design of the game rules and logic.",
+            "Object-oriented modeling of the game elements.",
+            "Implementation of the interactive game loop.",
+            "Manual testing and adjustments."
           ],
           "limits": [
-            "Projet pédagogique individuel, pensé pour un usage en ligne de commande. [TODO EN]"
+            "Individual educational project, designed for command-line use."
           ]
         }
       },
       "biblio": {
         "badge": "Web + SQL",
         "title": "Library management",
-        "description": "Application web complète avec base de données, modélisation UML et SQL. [TODO EN]",
+        "description": "A complete web application with a database, UML modeling and SQL.",
         "detail": {
-          "problem": "Une bibliothèque a besoin d'une application pour gérer ses ouvrages et ses emprunts, avec des données cohérentes et interrogeables. L'objectif était de construire cette application de bout en bout, de la base de données à l'interface. [TODO EN]",
+          "problem": "A library needs an application to manage its books and loans, with consistent and queryable data. The goal was to build this application end to end, from the database to the interface.",
           "steps": [
-            "Modélisation UML du domaine (ouvrages, utilisateurs, emprunts). [TODO EN]",
-            "Conception de la base de données SQL. [TODO EN]",
-            "Développement de l'application web. [TODO EN]",
-            "Tests fonctionnels des parcours principaux. [TODO EN]"
+            "UML modeling of the domain (books, users, loans).",
+            "Design of the SQL database.",
+            "Development of the web application.",
+            "Functional testing of the main user flows."
           ],
           "limits": [
-            "Projet pédagogique, pensé pour un usage en environnement de démonstration. [TODO EN]"
+            "Educational project, designed for use in a demo environment."
           ]
         }
       },
       "vue": {
         "badge": "Vue.js",
         "title": "Vue.js app",
-        "description": "Application frontend moderne avec TypeScript, CRUD complet et Vitest. [TODO EN]",
+        "description": "A modern frontend application with TypeScript, full CRUD and Vitest.",
         "detail": {
-          "problem": "Une interface frontend moderne doit rester fiable à mesure qu'elle grandit, ce qui demande du typage et des tests. L'objectif était de construire une application Vue.js avec un CRUD complet, en TypeScript et testée avec Vitest. [TODO EN]",
+          "problem": "A modern frontend must stay reliable as it grows, which requires typing and tests. The goal was to build a Vue.js application with full CRUD, written in TypeScript and tested with Vitest.",
           "steps": [
-            "Mise en place du projet Vue.js en TypeScript. [TODO EN]",
-            "Développement des opérations CRUD. [TODO EN]",
-            "Écriture de tests avec Vitest. [TODO EN]",
-            "Soutenance du projet en fin de semaine de formation. [TODO EN]"
+            "Setting up the Vue.js project in TypeScript.",
+            "Development of the CRUD operations.",
+            "Writing tests with Vitest.",
+            "Project presentation at the end of the training week."
           ],
           "limits": [
-            "Projet de formation réalisé en temps contraint (une semaine). [TODO EN]"
+            "Training project completed under time constraints (one week)."
           ]
         }
       },
       "react": {
         "badge": "React",
         "title": "React app",
-        "description": "Application React avec TypeScript, hooks et React Router. [TODO EN]",
+        "description": "A React application with TypeScript, hooks and React Router.",
         "detail": {
-          "problem": "Une application React typée et bien routée est plus facile à faire évoluer sans tout casser. L'objectif était de construire une application avec TypeScript, des hooks et React Router. [TODO EN]",
+          "problem": "A typed, well-routed React application is easier to evolve without breaking everything. The goal was to build an application with TypeScript, hooks and React Router.",
           "steps": [
-            "Mise en place du projet React en TypeScript. [TODO EN]",
-            "Développement des composants et hooks. [TODO EN]",
-            "Mise en place du routing avec React Router. [TODO EN]",
-            "Soutenance du projet en fin de semaine de formation. [TODO EN]"
+            "Setting up the React project in TypeScript.",
+            "Development of components and hooks.",
+            "Setting up routing with React Router.",
+            "Project presentation at the end of the training week."
           ],
           "limits": [
-            "Projet de formation réalisé en temps contraint (une semaine). [TODO EN]"
+            "Training project completed under time constraints (one week)."
           ]
         }
       },
       "angular": {
         "badge": "Angular",
         "title": "Angular app",
-        "description": "Application Angular avec composants, routing et architecture modulaire. [TODO EN]",
+        "description": "An Angular application with components, routing and a modular architecture.",
         "detail": {
-          "problem": "Une application Angular bien structurée facilite la maintenance à plusieurs. L'objectif était de construire une application avec une architecture modulaire et un routing propre. [TODO EN]",
+          "problem": "A well-structured Angular application makes team maintenance easier. The goal was to build an application with a modular architecture and clean routing.",
           "steps": [
-            "Mise en place du projet Angular. [TODO EN]",
-            "Développement des composants et modules. [TODO EN]",
-            "Mise en place du routing. [TODO EN]",
-            "Soutenance du projet en fin de semaine de formation. [TODO EN]"
+            "Setting up the Angular project.",
+            "Development of components and modules.",
+            "Setting up routing.",
+            "Project presentation at the end of the training week."
           ],
           "limits": [
-            "Projet de formation réalisé en temps contraint (une semaine). [TODO EN]"
+            "Training project completed under time constraints (one week)."
           ]
         }
       },
       "docker": {
         "badge": "Docker",
         "title": "Containerization",
-        "description": "Gestion de conteneurs Docker, Dockerfiles et déploiement. [TODO EN]",
+        "description": "Managing Docker containers, Dockerfiles and deployment.",
         "detail": {
-          "problem": "Déployer une application de façon reproductible demande de maîtriser la conteneurisation, pas seulement de l'utiliser en ligne de commande. L'objectif était de gérer des conteneurs Docker de bout en bout, de l'image au déploiement. [TODO EN]",
+          "problem": "Deploying an application reproducibly requires mastering containerization, not just using it from the command line. The goal was to manage Docker containers end to end, from image to deployment.",
           "steps": [
-            "Écriture de Dockerfiles. [TODO EN]",
-            "Construction et gestion des images et conteneurs. [TODO EN]",
-            "Déploiement de l'application conteneurisée. [TODO EN]"
+            "Writing Dockerfiles.",
+            "Building and managing images and containers.",
+            "Deploying the containerized application."
           ],
           "limits": [
-            "Projet pédagogique, pensé pour un usage en environnement de démonstration. [TODO EN]"
+            "Educational project, designed for use in a demo environment."
           ]
         }
       },
       "p2b": {
         "badge": "React + Node.js",
         "title": "P2B – Rental platform",
-        "description": "Application web complète de location de logements (type Airbnb) avec backend, interface utilisateur et base de données. Projet de groupe. [TODO EN]",
+        "description": "A complete housing rental web application (Airbnb-style) with a backend, a user interface and a database. Group project.",
         "detail": {
-          "problem": "Une plateforme de location de logements doit faire cohabiter un backend, une base de données et une interface utilisateur cohérente, en équipe. L'objectif était de construire cette application complète en groupe, sur le modèle d'Airbnb. [TODO EN]",
+          "problem": "A housing rental platform must bring together a backend, a database and a consistent user interface, as a team. The goal was to build this complete application as a group, modeled on Airbnb.",
           "steps": [
-            "Conception du backend et de la base de données. [TODO EN]",
-            "Développement de l'interface utilisateur. [TODO EN]",
-            "Intégration entre les différentes parties développées par l'équipe. [TODO EN]",
-            "Tests des parcours principaux (recherche, réservation). [TODO EN]"
+            "Design of the backend and database.",
+            "Development of the user interface.",
+            "Integration of the parts developed by each team member.",
+            "Testing of the main user flows (search, booking)."
           ],
           "limits": [
-            "Projet de groupe pédagogique, le code n'est pas publié dans un dépôt GitHub public. [TODO EN]"
+            "Educational group project; the code is not published in a public GitHub repository."
           ]
         }
       }
@@ -520,7 +520,7 @@
       "label": "Get in touch",
       "title": "Let's work together",
       "description": "A project, a question, an opportunity? I'm available.",
-      "directLabel": "Tu peux aussi m'écrire directement : [TODO EN]",
+      "directLabel": "You can also email me directly:",
       "form": {
         "nameLabel": "Name",
         "namePlaceholder": "Your name",
@@ -533,15 +533,15 @@
     }
   },
   "project": {
-    "back": "← Retour au portfolio [TODO EN]",
-    "problemLabel": "Le problème [TODO EN]",
-    "approachLabel": "La démarche [TODO EN]",
-    "statsLabel": "Chiffres clés [TODO EN]",
-    "figuresLabel": "Résultats en image [TODO EN]",
-    "limitsLabel": "Limites [TODO EN]",
-    "techLabel": "Technologies [TODO EN]",
-    "githubCta": "Voir le code sur GitHub → [TODO EN]",
-    "noGithub": "Code non public (projet de groupe pédagogique). [TODO EN]",
-    "notFound": "Projet introuvable. [TODO EN]"
+    "back": "← Back to portfolio",
+    "problemLabel": "The problem",
+    "approachLabel": "Approach",
+    "statsLabel": "Key figures",
+    "figuresLabel": "Results in pictures",
+    "limitsLabel": "Limitations",
+    "techLabel": "Technologies",
+    "githubCta": "View the code on GitHub →",
+    "noGithub": "Code not public (educational group project).",
+    "notFound": "Project not found."
   }
 }
