@@ -408,6 +408,7 @@
       "label": "Me contacter",
       "title": "Travaillons ensemble",
       "description": "Un projet, une question, une opportunité ? Je suis disponible.",
+      "directLabel": "Tu peux aussi m'écrire directement :",
       "form": {
         "nameLabel": "Nom",
         "namePlaceholder": "Votre nom",

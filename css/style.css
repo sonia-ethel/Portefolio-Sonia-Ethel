@@ -336,6 +336,27 @@ body.dark .card-title {
   margin-top: 0.5rem;
 }
 
+.contact-direct {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.contact-email {
+  color: #b5935a;
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.contact-email:hover {
+  border-bottom-color: #b5935a;
+}
+
+body.dark .contact-direct {
+  color: #aaa;
+}
+
 .contact-form {
   display: flex;
   flex-direction: column;

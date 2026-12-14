@@ -520,6 +520,7 @@
       "label": "Get in touch",
       "title": "Let's work together",
       "description": "A project, a question, an opportunity? I'm available.",
+      "directLabel": "Tu peux aussi m'écrire directement : [TODO EN]",
       "form": {
         "nameLabel": "Name",
         "namePlaceholder": "Your name",
