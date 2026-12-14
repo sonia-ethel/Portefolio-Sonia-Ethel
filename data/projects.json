@@ -8,10 +8,10 @@
       "github": "https://github.com/sonia-ethel/AIL-MLN3-Machine-Learning",
       "tech": ["Python", "pandas", "numpy", "scikit-learn", "matplotlib"],
       "stats": [
-        { "value": "6 000", "labelKey": "portfolio.projects.mln.detail.stats.clients" },
-        { "value": "0,661", "labelKey": "portfolio.projects.mln.detail.stats.recall" },
-        { "value": "0,393", "labelKey": "portfolio.projects.mln.detail.stats.f1" },
-        { "value": "× 2,6", "labelKey": "portfolio.projects.mln.detail.stats.aucpr" }
+        { "valueFr": "6 000", "valueEn": "6,000", "labelKey": "portfolio.projects.mln.detail.stats.clients" },
+        { "valueFr": "0,661", "valueEn": "0.661", "labelKey": "portfolio.projects.mln.detail.stats.recall" },
+        { "valueFr": "0,393", "valueEn": "0.393", "labelKey": "portfolio.projects.mln.detail.stats.f1" },
+        { "valueFr": "× 2,6", "valueEn": "× 2.6", "labelKey": "portfolio.projects.mln.detail.stats.aucpr" }
       ],
       "figures": [
         {
@@ -35,21 +35,21 @@
       "github": "https://github.com/sonia-ethel/AIL-IMG3-Vision",
       "tech": ["Python", "OpenCV", "Pillow", "scikit-learn", "pandas", "numpy", "Jupyter Notebook"],
       "stats": [
-        { "value": "≈ 1 000", "labelKey": "portfolio.projects.vision.detail.stats.images" },
-        { "value": "0,847", "labelKey": "portfolio.projects.vision.detail.stats.f1macro" },
-        { "value": "49 / 50", "labelKey": "portfolio.projects.vision.detail.stats.defects" },
-        { "value": "2", "labelKey": "portfolio.projects.vision.detail.stats.cameras" }
+        { "valueFr": "1 020", "valueEn": "1,020", "labelKey": "portfolio.projects.vision.detail.stats.images" },
+        { "valueFr": "0,847", "valueEn": "0.847", "labelKey": "portfolio.projects.vision.detail.stats.f1macro" },
+        { "valueFr": "49 / 50", "valueEn": "49 / 50", "labelKey": "portfolio.projects.vision.detail.stats.defects" },
+        { "valueFr": "2", "valueEn": "2", "labelKey": "portfolio.projects.vision.detail.stats.cameras" }
       ],
       "figures": [
         {
-          "srcFr": "assets/projects/vision/planche_reussites_test.jpg",
-          "srcEn": "assets/projects/vision/planche_reussites_test.jpg",
+          "srcFr": "assets/projects/vision/planche_reussites_test-fr.jpg",
+          "srcEn": "assets/projects/vision/planche_reussites_test-en.jpg",
           "type": "image",
           "captionKey": "portfolio.projects.vision.detail.figures.success"
         },
         {
-          "srcFr": "assets/projects/vision/planche_echecs_test.jpg",
-          "srcEn": "assets/projects/vision/planche_echecs_test.jpg",
+          "srcFr": "assets/projects/vision/planche_echecs_test-fr.jpg",
+          "srcEn": "assets/projects/vision/planche_echecs_test-en.jpg",
           "type": "image",
           "captionKey": "portfolio.projects.vision.detail.figures.errors"
         }
