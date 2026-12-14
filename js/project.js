@@ -1,0 +1,150 @@
+// === PAGE PROJET (project.html?slug=...) ===
+// Combine data/projects.json (chiffres, images, liens) et les traductions
+// (locales/<lang>.json, via i18n.js) pour afficher le détail d'un projet.
+
+const PROJECT_SLUG = new URLSearchParams(window.location.search).get('slug');
+
+let projectsData = null;
+let lastDict = null;
+let lastLang = null;
+
+async function loadProjectsData() {
+  const response = await fetch('data/projects.json');
+  if (!response.ok) throw new Error('Could not load data/projects.json');
+  return response.json();
+}
+
+function clear(el) {
+  while (el.firstChild) el.removeChild(el.firstChild);
+}
+
+function renderProject(dict, lang, data) {
+  const content = document.getElementById('projectContent');
+  const notFound = document.getElementById('projectNotFound');
+
+  const i18nProj = getTranslation(dict, `portfolio.projects.${PROJECT_SLUG}`);
+  const dataProj = data.projects.find((p) => p.slug === PROJECT_SLUG);
+
+  if (!PROJECT_SLUG || !i18nProj || !dataProj || !i18nProj.detail) {
+    content.hidden = true;
+    notFound.hidden = false;
+    return;
+  }
+
+  notFound.hidden = true;
+  content.hidden = false;
+  content.style.setProperty('--project-color', dataProj.color);
+
+  document.title = `${i18nProj.title} | Portfolio Sonia-Ethel`;
+
+  document.getElementById('projectBadge').textContent = `${dataProj.icon} ${i18nProj.badge}`;
+  document.getElementById('projectTitle').textContent = i18nProj.title;
+  document.getElementById('projectDescription').textContent = i18nProj.description;
+  document.getElementById('projectProblem').textContent = i18nProj.detail.problem;
+
+  const stepsEl = document.getElementById('projectSteps');
+  clear(stepsEl);
+  (i18nProj.detail.steps || []).forEach((step) => {
+    const li = document.createElement('li');
+    li.textContent = step;
+    stepsEl.appendChild(li);
+  });
+
+  const statsSection = document.getElementById('projectStatsSection');
+  const statsEl = document.getElementById('projectStats');
+  clear(statsEl);
+  if (dataProj.stats && dataProj.stats.length > 0) {
+    statsSection.hidden = false;
+    dataProj.stats.forEach((stat) => {
+      const tile = document.createElement('div');
+      tile.className = 'stat-tile';
+      const value = document.createElement('span');
+      value.className = 'stat-value';
+      value.textContent = stat.value;
+      const label = document.createElement('span');
+      label.className = 'stat-label';
+      label.textContent = getTranslation(dict, stat.labelKey) || '';
+      tile.appendChild(value);
+      tile.appendChild(label);
+      statsEl.appendChild(tile);
+    });
+  } else {
+    statsSection.hidden = true;
+  }
+
+  const figuresSection = document.getElementById('projectFiguresSection');
+  const figuresEl = document.getElementById('projectFigures');
+  clear(figuresEl);
+  if (dataProj.figures && dataProj.figures.length > 0) {
+    figuresSection.hidden = false;
+    dataProj.figures.forEach((fig) => {
+      const figure = document.createElement('figure');
+      figure.className = 'project-figure';
+      const img = document.createElement('img');
+      img.src = lang === 'en' ? fig.srcEn : fig.srcFr;
+      img.loading = 'lazy';
+      const caption = document.createElement('figcaption');
+      caption.textContent = getTranslation(dict, fig.captionKey) || '';
+      img.alt = caption.textContent;
+      figure.appendChild(img);
+      figure.appendChild(caption);
+      figuresEl.appendChild(figure);
+    });
+  } else {
+    figuresSection.hidden = true;
+  }
+
+  const limitsEl = document.getElementById('projectLimits');
+  clear(limitsEl);
+  (i18nProj.detail.limits || []).forEach((limit) => {
+    const li = document.createElement('li');
+    li.textContent = limit;
+    limitsEl.appendChild(li);
+  });
+
+  const techEl = document.getElementById('projectTech');
+  clear(techEl);
+  (dataProj.tech || []).forEach((tech) => {
+    const tag = document.createElement('span');
+    tag.className = 'tech-tag';
+    tag.textContent = tech;
+    techEl.appendChild(tag);
+  });
+
+  const githubEl = document.getElementById('projectGithub');
+  clear(githubEl);
+  if (dataProj.github) {
+    const link = document.createElement('a');
+    link.href = dataProj.github;
+    link.target = '_blank';
+    link.className = 'btn';
+    link.textContent = getTranslation(dict, 'project.githubCta') || '';
+    githubEl.appendChild(link);
+  } else {
+    const note = document.createElement('p');
+    note.className = 'project-no-github';
+    note.textContent = getTranslation(dict, 'project.noGithub') || '';
+    githubEl.appendChild(note);
+  }
+}
+
+function tryRender() {
+  if (lastDict && lastLang && projectsData) {
+    renderProject(lastDict, lastLang, projectsData);
+  }
+}
+
+window.addEventListener('i18n:ready', (event) => {
+  lastDict = event.detail.dict;
+  lastLang = event.detail.lang;
+  tryRender();
+});
+
+loadProjectsData()
+  .then((data) => {
+    projectsData = data;
+    tryRender();
+  })
+  .catch((error) => {
+    console.error('project.js: failed to load data/projects.json', error);
+  });

@@ -208,6 +208,30 @@ body.dark .hero::before {
   transform: scale(1.05);
 }
 
+/* Visuel sobre (dégradé + icône) à la place d'une photo de stock */
+.card-visual {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--card-color) 18%, #faf9f7) 0%, color-mix(in srgb, var(--card-color) 6%, #faf9f7) 100%);
+  transition: transform 0.5s ease;
+}
+
+.card:hover .card-visual {
+  transform: scale(1.05);
+}
+
+.card-visual-icon {
+  font-size: 2.6rem;
+  filter: grayscale(0.15);
+}
+
+body.dark .card-visual {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--card-color) 22%, #1a1a1a) 0%, color-mix(in srgb, var(--card-color) 8%, #1a1a1a) 100%);
+}
+
 /* Overlay au hover */
 .card-overlay {
   position: absolute;
@@ -310,6 +334,27 @@ body.dark .card-title {
   color: #888;
   font-size: 1rem;
   margin-top: 0.5rem;
+}
+
+.contact-direct {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: #888;
+}
+
+.contact-email {
+  color: #b5935a;
+  font-weight: 500;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s;
+}
+
+.contact-email:hover {
+  border-bottom-color: #b5935a;
+}
+
+body.dark .contact-direct {
+  color: #aaa;
 }
 
 .contact-form {
@@ -1608,6 +1653,211 @@ body.dark .btn-outline {
 body.dark .btn-outline:hover {
   background-color: #f0ece4;
   color: #1a1a1a;
+}
+
+/* === PAGE PROJET (project.html) === */
+.project-detail {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 3rem 2rem 6rem;
+}
+
+.project-back {
+  display: inline-block;
+  font-size: 0.85rem;
+  color: #888;
+  margin-bottom: 2rem;
+  transition: color 0.2s;
+}
+
+.project-back:hover {
+  color: #b5935a;
+}
+
+.project-not-found {
+  text-align: center;
+  padding: 4rem 0;
+  color: #888;
+}
+
+.project-hero {
+  margin-bottom: 2.5rem;
+}
+
+.project-badge {
+  display: inline-block;
+  padding: 0.3rem 0.9rem;
+  background-color: color-mix(in srgb, var(--project-color, #b5935a) 15%, transparent);
+  color: var(--project-color, #b5935a);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  border-radius: 2px;
+  margin-bottom: 1rem;
+}
+
+.project-title {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(2rem, 5vw, 3rem);
+  color: #1a1a1a;
+  margin-bottom: 0.8rem;
+}
+
+.project-description {
+  color: #777;
+  font-size: 1rem;
+  line-height: 1.7;
+  max-width: 640px;
+}
+
+.project-section {
+  margin-top: 2.8rem;
+}
+
+.project-section-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: #1a1a1a;
+  margin-bottom: 1rem;
+}
+
+.project-problem {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.project-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding-left: 1.3rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+.project-steps li::marker {
+  color: var(--project-color, #b5935a);
+  font-weight: 600;
+}
+
+.project-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+}
+
+.stat-tile {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  padding: 1.2rem 1rem;
+  border: 1px solid #e5e5e5;
+  text-align: center;
+}
+
+.stat-value {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--project-color, #b5935a);
+}
+
+.stat-label {
+  font-size: 0.78rem;
+  color: #888;
+  line-height: 1.4;
+}
+
+.project-figures {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.project-figure {
+  border: 1px solid #e5e5e5;
+  padding: 1rem;
+}
+
+.project-figure img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.project-figure figcaption {
+  margin-top: 0.8rem;
+  font-size: 0.85rem;
+  color: #888;
+  line-height: 1.6;
+}
+
+.project-limits {
+  display: flex;
+  flex-direction: column;
+  gap: 0.7rem;
+  padding-left: 1.3rem;
+  color: #555;
+  line-height: 1.7;
+}
+
+.project-tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.tech-tag {
+  padding: 0.35rem 0.9rem;
+  border: 1px solid #e5e5e5;
+  border-radius: 2px;
+  font-size: 0.82rem;
+  color: #555;
+}
+
+.project-github {
+  margin-top: 3rem;
+}
+
+.project-no-github {
+  color: #888;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+/* Dark mode */
+body.dark .project-back {
+  color: #aaa;
+}
+
+body.dark .project-title,
+body.dark .project-section-title {
+  color: #f0ece4;
+}
+
+body.dark .project-description,
+body.dark .project-problem,
+body.dark .project-steps,
+body.dark .project-limits {
+  color: #bbb;
+}
+
+body.dark .stat-tile,
+body.dark .project-figure,
+body.dark .tech-tag {
+  border-color: #333;
+}
+
+body.dark .tech-tag {
+  color: #ccc;
+}
+
+body.dark .stat-label,
+body.dark .project-not-found,
+body.dark .project-no-github {
+  color: #999;
 }
 
 

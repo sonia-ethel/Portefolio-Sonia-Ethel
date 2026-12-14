@@ -1,0 +1,16 @@
+<svg viewBox="0 0 570 350" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="cmTitle">
+<title id="cmTitle">Confusion matrix (test set, 900 customers)</title>
+<text x="285.0" y="30" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#1a1a1a">Confusion matrix (test set, 900 customers)</text>
+<text x="260.0" y="58" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#777777">Predicted negative</text>
+<text x="440.0" y="58" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" fill="#777777">Predicted positive</text>
+<text x="158" y="125.0" text-anchor="end" dominant-baseline="middle" font-family="Inter, sans-serif" font-size="13" fill="#777777">Actual negative</text>
+<text x="158" y="235.0" text-anchor="end" dominant-baseline="middle" font-family="Inter, sans-serif" font-size="13" fill="#777777">Actual positive</text>
+<rect x="170" y="70" width="176" height="106" fill="#e9e5db" stroke="#e5e5e5"/>
+<text x="258.0" y="133.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#1a1a1a">557</text>
+<rect x="350" y="70" width="176" height="106" fill="#f3dede" stroke="#e5e5e5"/>
+<text x="438.0" y="133.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#1a1a1a">216</text>
+<rect x="170" y="180" width="176" height="106" fill="#f3dede" stroke="#e5e5e5"/>
+<text x="258.0" y="243.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#1a1a1a">43</text>
+<rect x="350" y="180" width="176" height="106" fill="#14b8a633" stroke="#e5e5e5"/>
+<text x="438.0" y="243.0" text-anchor="middle" font-family="Inter, sans-serif" font-size="30" font-weight="700" fill="#1a1a1a">84</text>
+</svg>

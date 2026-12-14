@@ -1,0 +1,32 @@
+<svg viewBox="0 0 710 322" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="barTitle">
+<title id="barTitle">Rappel par segment (test)</title>
+<text x="355.0" y="28" text-anchor="middle" font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#1a1a1a">Rappel par segment (test)</text>
+<text x="210" y="73.0" text-anchor="end" font-family="Inter, sans-serif" font-size="13" fill="#1a1a1a">Global</text>
+<rect x="220" y="56" width="420" height="20" fill="#e5e5e5"/>
+<rect x="220" y="56" width="277.6" height="20" fill="#14b8a6"/>
+<text x="650" y="73.0" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">0.661</text>
+<text x="210" y="109.0" text-anchor="end" font-family="Inter, sans-serif" font-size="13" fill="#1a1a1a">Version 3.4</text>
+<rect x="220" y="92" width="420" height="20" fill="#e5e5e5"/>
+<rect x="220" y="92" width="375.1" height="20" fill="#14b8a6"/>
+<text x="650" y="109.0" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">0.893</text>
+<text x="210" y="145.0" text-anchor="end" font-family="Inter, sans-serif" font-size="13" fill="#1a1a1a">Version 4.0</text>
+<rect x="220" y="128" width="420" height="20" fill="#e5e5e5"/>
+<rect x="220" y="128" width="112.1" height="20" fill="#c0392b"/>
+<text x="650" y="145.0" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">0.267</text>
+<text x="210" y="181.0" text-anchor="end" font-family="Inter, sans-serif" font-size="13" fill="#1a1a1a">Segment ETI</text>
+<rect x="220" y="164" width="420" height="20" fill="#e5e5e5"/>
+<rect x="220" y="164" width="380.1" height="20" fill="#14b8a6"/>
+<text x="650" y="181.0" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">0.905</text>
+<text x="210" y="217.0" text-anchor="end" font-family="Inter, sans-serif" font-size="13" fill="#1a1a1a">Segment Particulier</text>
+<rect x="220" y="200" width="420" height="20" fill="#e5e5e5"/>
+<rect x="220" y="200" width="164.2" height="20" fill="#c0392b"/>
+<text x="650" y="217.0" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">0.391</text>
+<text x="210" y="253.0" text-anchor="end" font-family="Inter, sans-serif" font-size="13" fill="#1a1a1a">Plus de 2 tickets / 90j</text>
+<rect x="220" y="236" width="420" height="20" fill="#e5e5e5"/>
+<rect x="220" y="236" width="346.1" height="20" fill="#14b8a6"/>
+<text x="650" y="253.0" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">0.824</text>
+<text x="210" y="289.0" text-anchor="end" font-family="Inter, sans-serif" font-size="13" fill="#1a1a1a">0 ou 1 ticket / 90j</text>
+<rect x="220" y="272" width="420" height="20" fill="#e5e5e5"/>
+<rect x="220" y="272" width="143.6" height="20" fill="#c0392b"/>
+<text x="650" y="289.0" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#1a1a1a">0.342</text>
+</svg>
