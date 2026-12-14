@@ -208,6 +208,30 @@ body.dark .hero::before {
   transform: scale(1.05);
 }
 
+/* Visuel sobre (dégradé + icône) à la place d'une photo de stock */
+.card-visual {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, color-mix(in srgb, var(--card-color) 18%, #faf9f7) 0%, color-mix(in srgb, var(--card-color) 6%, #faf9f7) 100%);
+  transition: transform 0.5s ease;
+}
+
+.card:hover .card-visual {
+  transform: scale(1.05);
+}
+
+.card-visual-icon {
+  font-size: 2.6rem;
+  filter: grayscale(0.15);
+}
+
+body.dark .card-visual {
+  background: linear-gradient(135deg, color-mix(in srgb, var(--card-color) 22%, #1a1a1a) 0%, color-mix(in srgb, var(--card-color) 8%, #1a1a1a) 100%);
+}
+
 /* Overlay au hover */
 .card-overlay {
   position: absolute;

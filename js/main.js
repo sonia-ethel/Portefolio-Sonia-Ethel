@@ -252,67 +252,6 @@ if (cursorDot && cursorOutline) {
     cursorOutline.style.opacity = '0.6';
   });
 }
-// === API UNSPLASH ===
-const UNSPLASH_KEY = 'Qeg7hzYtJdN9akgYxRYtkLwXJWpvPAbxHHtdJOiK6zA';
-
-const projectImages = [
-    // === PROJETS IA / EDGE ===
-  { id: 'img-mln', query: 'data science machine learning' },
-  { id: 'img-vision', query: 'computer vision camera inspection' },
-  { id: 'img-vrt', query: 'server virtualization data center' },
-  { id: 'img-tdd', query: 'software testing code' },
-  { id: 'img-dvc', query: 'terminal command line' },
-    // === PROJETS PRÉCÉDENTS ===
-  { id: 'img-python', query: 'python programming' },
-  { id: 'img-biblio', query: 'library books' },
-  { id: 'img-vue', query: 'dashboard interface' },
-  { id: 'img-react', query: 'web application' },
-  { id: 'img-angular', query: 'software architecture' },
-  { id: 'img-docker', query: 'server container' },
-  { id: 'img-p2b', query: 'real estate rental' },
-];
-
-const fallbacks = {
-    // === FALLBACKS PROJETS IA / EDGE ===
-  'img-mln': 'https://images.unsplash.com/photo-1551434678-e076c223a692?w=400', // dashboard/scoring
-  'img-vision': 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=400', // python/vision
-  'img-vrt': 'https://images.unsplash.com/photo-1605745341112-85968b19335b?w=400', // serveurs
-  'img-tdd': 'https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400', // code/web
-  'img-dvc': 'https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=400', // architecture logicielle
-    // === FALLBACKS PROJETS PRÉCÉDENTS ===
-  'img-python': 'https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?w=400',
-  'img-biblio': 'https://images.unsplash.com/photo-1481627834876-b7833e8f5570?w=400',
-  'img-vue': 'https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400',
-  'img-react': 'https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=400',
-  'img-angular': 'https://images.unsplash.com/photo-1587620962725-abab7fe55159?w=400',
-  'img-docker': 'https://images.unsplash.com/photo-1605745341112-85968b19335b?w=400',
-  'img-p2b': 'https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400', // maison/location
-};
-
-async function loadUnsplashImages() {
-  for (const project of projectImages) {
-    const img = document.getElementById(project.id);
-    if (!img) continue;
-
-    try {
-      const response = await fetch(
-        `https://api.unsplash.com/photos/random?query=${project.query}&orientation=landscape&client_id=${UNSPLASH_KEY}`
-      );
-      const data = await response.json();
-      if (data.urls) {
-        img.src = data.urls.small;
-        img.alt = data.alt_description || project.query;
-      } else {
-        img.src = fallbacks[project.id];
-      }
-    } catch (error) {
-      img.src = fallbacks[project.id];
-    }
-  }
-}
-
-loadUnsplashImages();
-
 // === SCROLL TO TOP ===
 const scrollTopBtn = document.getElementById('scrollTop');
 
