@@ -331,8 +331,8 @@
             "cameras": "Cameras evaluated separately"
           },
           "figures": {
-            "success": "Correctly classified test examples, by class and by camera.",
-            "errors": "Misclassified test examples: most of them come from camera 2's bias."
+            "success": "Two correctly classified examples per class, from the test set.",
+            "errors": "Seven selected errors from the test set, most come from camera 2's bias."
           },
           "limits": [
             "Each image shows only one side of the part: a defect on the unphotographed side goes undetected.",

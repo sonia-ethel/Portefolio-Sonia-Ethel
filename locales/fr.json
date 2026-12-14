@@ -222,8 +222,8 @@
             "cameras": "Caméras évaluées séparément"
           },
           "figures": {
-            "success": "Exemples bien classés du jeu de test, par classe et par caméra.",
-            "errors": "Exemples mal classés du jeu de test : la plupart viennent du biais de la caméra 2."
+            "success": "Deux exemples bien classés par classe, pris sur le jeu de test.",
+            "errors": "Sept erreurs choisies sur le jeu de test, la plupart viennent du biais de la caméra 2."
           },
           "limits": [
             "Chaque image est une seule vue de la pièce : un défaut sur la face non photographiée échappe au contrôle.",
