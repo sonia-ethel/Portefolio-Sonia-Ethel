@@ -424,6 +424,8 @@
   },
   "project": {
     "back": "← Retour au portfolio",
+    "prevAria": "Projet précédent",
+    "nextAria": "Projet suivant",
     "problemLabel": "Le problème",
     "approachLabel": "La démarche",
     "statsLabel": "Chiffres clés",
