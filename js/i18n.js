@@ -40,9 +40,24 @@ function updateLangButtons(lang) {
   });
 }
 
+// Sur un premier chargement, beaucoup de fichiers sont demandés en même temps
+// (polices, scripts, JSON...) ; on réessaie en cas d'échec passager plutôt
+// que de laisser la page sans traductions.
+async function fetchWithRetry(url, retries = 2, delayMs = 300) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error(`HTTP ${response.status} for ${url}`);
+      return response;
+    } catch (error) {
+      if (attempt >= retries) throw error;
+      await new Promise((resolve) => setTimeout(resolve, delayMs * (attempt + 1)));
+    }
+  }
+}
+
 async function loadTranslations(lang) {
-  const response = await fetch(`locales/${lang}.json`);
-  if (!response.ok) throw new Error(`Could not load locales/${lang}.json`);
+  const response = await fetchWithRetry(`locales/${lang}.json`);
   return response.json();
 }
 

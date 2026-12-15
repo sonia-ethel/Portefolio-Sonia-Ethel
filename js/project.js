@@ -8,10 +8,32 @@ let projectsData = null;
 let lastDict = null;
 let lastLang = null;
 
+// Même logique de réessai que loadTranslations dans i18n.js : cette page
+// charge plusieurs fichiers en parallèle (polices, scripts, JSON, figures),
+// donc un échec passager au premier chargement ne doit pas laisser la page vide.
+async function fetchWithRetry(url, retries = 2, delayMs = 300) {
+  for (let attempt = 0; ; attempt++) {
+    try {
+      const response = await fetch(url);
+      if (!response.ok) throw new Error(`HTTP ${response.status} for ${url}`);
+      return response;
+    } catch (error) {
+      if (attempt >= retries) throw error;
+      await new Promise((resolve) => setTimeout(resolve, delayMs * (attempt + 1)));
+    }
+  }
+}
+
 async function loadProjectsData() {
-  const response = await fetch('data/projects.json');
-  if (!response.ok) throw new Error('Could not load data/projects.json');
+  const response = await fetchWithRetry('data/projects.json');
   return response.json();
+}
+
+function showLoadError() {
+  const content = document.getElementById('projectContent');
+  const notFound = document.getElementById('projectNotFound');
+  if (content) content.hidden = true;
+  if (notFound) notFound.hidden = false;
 }
 
 function clear(el) {
@@ -147,4 +169,5 @@ loadProjectsData()
   })
   .catch((error) => {
     console.error('project.js: failed to load data/projects.json', error);
+    showLoadError();
   });

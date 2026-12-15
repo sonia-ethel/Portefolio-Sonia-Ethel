@@ -1,7 +1,8 @@
-Dépose ici le CV au format PDF, sous le nom exact :
+Dépose ici les deux CV au format PDF, sous les noms exacts :
 
 ```
-CV-Sonia-Ethel-Montchon.pdf
+CV-Sonia-Ethel-Montchon-FR.pdf
+CV-Sonia-Ethel-Montchon-EN.pdf
 ```
 
-Le bouton "Télécharger mon CV" de about.html pointe vers ce fichier. Une fois le PDF ajouté, ce README peut être supprimé.
+Le bouton "Télécharger mon CV" de about.html pointe vers l'un ou l'autre selon la langue active (clé i18n `cv.file` dans locales/fr.json et locales/en.json). Une fois les deux PDF ajoutés, ce README peut être supprimé.
