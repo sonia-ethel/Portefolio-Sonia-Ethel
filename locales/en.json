@@ -530,6 +530,8 @@
   },
   "project": {
     "back": "← Back to portfolio",
+    "prevAria": "Previous project",
+    "nextAria": "Next project",
     "problemLabel": "The problem",
     "approachLabel": "Approach",
     "statsLabel": "Key figures",

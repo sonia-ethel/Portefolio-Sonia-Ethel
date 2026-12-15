@@ -1866,6 +1866,65 @@ body.dark .project-no-github {
   color: #999;
 }
 
+/* === PROJECT PREV/NEXT ARROWS === */
+.project-nav-arrow {
+  position: fixed;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 45px;
+  height: 45px;
+  border: 1px solid #1a1a1a;
+  background-color: #fff;
+  color: #1a1a1a;
+  font-size: 1.1rem;
+  text-decoration: none;
+  z-index: 998;
+  transition: all 0.2s;
+}
+
+.project-nav-arrow:hover {
+  background-color: #1a1a1a;
+  color: #fff;
+}
+
+.project-nav-prev {
+  left: 1.5rem;
+}
+
+.project-nav-next {
+  right: 1.5rem;
+}
+
+body.dark .project-nav-arrow {
+  background-color: #111;
+  border-color: #f0ece4;
+  color: #f0ece4;
+}
+
+body.dark .project-nav-arrow:hover {
+  background-color: #f0ece4;
+  color: #1a1a1a;
+}
+
+@media (max-width: 768px) {
+  .project-nav-arrow {
+    width: 36px;
+    height: 36px;
+    font-size: 0.95rem;
+  }
+
+  .project-nav-prev {
+    left: 0.5rem;
+  }
+
+  .project-nav-next {
+    right: 0.5rem;
+  }
+}
+
 
 
 

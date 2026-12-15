@@ -34,6 +34,40 @@ function showLoadError() {
   const notFound = document.getElementById('projectNotFound');
   if (content) content.hidden = true;
   if (notFound) notFound.hidden = false;
+  hideProjectNav();
+}
+
+// Permet de passer au projet précédent/suivant sans repasser par le portfolio.
+function hideProjectNav() {
+  const prevBtn = document.getElementById('projectPrevBtn');
+  const nextBtn = document.getElementById('projectNextBtn');
+  if (prevBtn) prevBtn.hidden = true;
+  if (nextBtn) nextBtn.hidden = true;
+}
+
+function updateProjectNav(dict, data, currentIndex) {
+  const prevBtn = document.getElementById('projectPrevBtn');
+  const nextBtn = document.getElementById('projectNextBtn');
+  if (!prevBtn || !nextBtn) return;
+
+  const prevProj = currentIndex > 0 ? data.projects[currentIndex - 1] : null;
+  const nextProj = currentIndex < data.projects.length - 1 ? data.projects[currentIndex + 1] : null;
+
+  if (prevProj) {
+    prevBtn.href = `project.html?slug=${prevProj.slug}`;
+    prevBtn.title = getTranslation(dict, `portfolio.projects.${prevProj.slug}.title`) || '';
+    prevBtn.hidden = false;
+  } else {
+    prevBtn.hidden = true;
+  }
+
+  if (nextProj) {
+    nextBtn.href = `project.html?slug=${nextProj.slug}`;
+    nextBtn.title = getTranslation(dict, `portfolio.projects.${nextProj.slug}.title`) || '';
+    nextBtn.hidden = false;
+  } else {
+    nextBtn.hidden = true;
+  }
 }
 
 function clear(el) {
@@ -45,17 +79,20 @@ function renderProject(dict, lang, data) {
   const notFound = document.getElementById('projectNotFound');
 
   const i18nProj = getTranslation(dict, `portfolio.projects.${PROJECT_SLUG}`);
-  const dataProj = data.projects.find((p) => p.slug === PROJECT_SLUG);
+  const projectIndex = data.projects.findIndex((p) => p.slug === PROJECT_SLUG);
+  const dataProj = projectIndex === -1 ? undefined : data.projects[projectIndex];
 
   if (!PROJECT_SLUG || !i18nProj || !dataProj || !i18nProj.detail) {
     content.hidden = true;
     notFound.hidden = false;
+    hideProjectNav();
     return;
   }
 
   notFound.hidden = true;
   content.hidden = false;
   content.style.setProperty('--project-color', dataProj.color);
+  updateProjectNav(dict, data, projectIndex);
 
   document.title = `${i18nProj.title} | Portfolio Sonia-Ethel`;
 
@@ -155,6 +192,12 @@ function tryRender() {
     renderProject(lastDict, lastLang, projectsData);
   }
 }
+
+document.addEventListener('keydown', (event) => {
+  if (event.key !== 'ArrowLeft' && event.key !== 'ArrowRight') return;
+  const btn = document.getElementById(event.key === 'ArrowLeft' ? 'projectPrevBtn' : 'projectNextBtn');
+  if (btn && !btn.hidden) window.location.href = btn.href;
+});
 
 window.addEventListener('i18n:ready', (event) => {
   lastDict = event.detail.dict;
