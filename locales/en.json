@@ -29,6 +29,9 @@
   "common": {
     "scrollTop": "Back to top"
   },
+  "cv": {
+    "file": "assets/cv/CV-Sonia-Ethel-Montchon-EN.pdf"
+  },
   "home": {
     "hero": {
       "subtitle": "Hi, I'm",
