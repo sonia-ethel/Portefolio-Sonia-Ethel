@@ -1,0 +1,32 @@
+<svg viewBox="0 0 750 374" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="f1CatTitle">
+<title id="f1CatTitle">F1 par catégorie (test, 448 tickets)</title>
+<text x="375.0" y="32" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="600" fill="#1a1a1a">F1 par catégorie (test, 448 tickets)</text>
+<text x="240" y="85.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Macro (global)</text>
+<rect x="250" y="66" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="66" width="379.7" height="22" fill="#ec4899"/>
+<text x="680" y="85.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0,904</text>
+<text x="240" y="127.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Accès</text>
+<rect x="250" y="108" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="108" width="389.3" height="22" fill="#ec4899"/>
+<text x="680" y="127.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0,927</text>
+<text x="240" y="169.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Demande</text>
+<rect x="250" y="150" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="150" width="401.5" height="22" fill="#ec4899"/>
+<text x="680" y="169.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0,956</text>
+<text x="240" y="211.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Facturation</text>
+<rect x="250" y="192" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="192" width="336.0" height="22" fill="#c0392b"/>
+<text x="680" y="211.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0,800</text>
+<text x="240" y="253.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Logiciel</text>
+<rect x="250" y="234" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="234" width="388.5" height="22" fill="#ec4899"/>
+<text x="680" y="253.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0,925</text>
+<text x="240" y="295.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Matériel</text>
+<rect x="250" y="276" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="276" width="373.4" height="22" fill="#ec4899"/>
+<text x="680" y="295.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0,889</text>
+<text x="240" y="337.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Réseau</text>
+<rect x="250" y="318" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="318" width="390.2" height="22" fill="#ec4899"/>
+<text x="680" y="337.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0,929</text>
+</svg>
