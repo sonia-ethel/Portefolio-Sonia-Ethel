@@ -12,7 +12,7 @@
     "contact": "Contacter"
   },
   "footer": {
-    "tagline": "Étudiante en IA & Big Data — ETNA 2026",
+    "tagline": "Étudiante en intelligence artificielle, orientée machine learning et robotique — ETNA 2026",
     "home": "Accueil",
     "about": "À propos",
     "portfolio": "Portfolio",
@@ -29,7 +29,7 @@
   "home": {
     "hero": {
       "subtitle": "Bonjour, je suis",
-      "description": "Étudiante en Bachelor Informatique à l'ETNA, spécialisée en Intelligence Artificielle et Big Data. Je construis des pipelines de données et des modèles de machine learning, du nettoyage des données jusqu'à l'évaluation.",
+      "description": "Étudiante en Bachelor Informatique à l'ETNA, orientée machine learning et robotique. Je construis des pipelines de données et des modèles de machine learning, du nettoyage des données jusqu'à l'évaluation.",
       "cta": "Voir mes projets"
     },
     "morph": ["Sonia-Ethel", "Étudiante en IA", "Créative", "Data Analyst", "Curieuse", "Sonia-Ethel"],
@@ -72,7 +72,7 @@
     "aboutPreview": {
       "label": "À propos",
       "title": "Qui suis-<em>je</em> ?",
-      "description": "Étudiante en Bachelor Informatique à l'ETNA, spécialisée en Intelligence Artificielle et Big Data. Je suis actuellement en alternance chez AI Group, où je développe des outils de chiffrage et d'automatisation des reporting. Je construis aussi mes propres pipelines de machine learning, de la donnée brute jusqu'au modèle évalué.",
+      "description": "Étudiante en Bachelor Informatique à l'ETNA, orientée machine learning et robotique. Je suis actuellement en alternance chez AI Group, où je développe des outils de chiffrage et d'automatisation des reporting. Je construis aussi mes propres pipelines de machine learning, de la donnée brute jusqu'au modèle évalué.",
       "cta": "Découvrir mon parcours"
     },
     "portfolioPreview": {
@@ -96,8 +96,8 @@
   "about": {
     "hero": {
       "label": "À propos",
-      "role": "Étudiante en Intelligence Artificielle & Big Data — ETNA",
-      "bio": "Étudiante en Bachelor Informatique à l'ETNA, spécialisée en Intelligence Artificielle et Big Data. Je suis actuellement en alternance chez AI Group, où je développe des outils de chiffrage et d'automatisation de reporting. Mes missions incluent également la conception d'un agent conversationnel. En parallèle, je construis mes propres pipelines de machine learning — scoring de risque client, classification d'images pour le contrôle qualité — de la donnée brute jusqu'au modèle évalué.",
+      "role": "Étudiante en intelligence artificielle, orientée machine learning et robotique — ETNA",
+      "bio": "Étudiante en Bachelor Informatique à l'ETNA, orientée machine learning et robotique. Je suis actuellement en alternance chez AI Group, où je développe des outils de chiffrage et d'automatisation de reporting. Mes missions incluent également la conception d'un agent conversationnel. En parallèle, je construis mes propres pipelines de machine learning — scoring de risque client, contrôle qualité par vision par ordinateur, classification de tickets de support par NLP — de la donnée brute jusqu'au modèle évalué. Je prépare la suite de mon parcours vers un master qui relie le machine learning aux systèmes embarqués et à la robotique.",
       "cvButton": "Télécharger mon CV (PDF)"
     },
     "skills": {
@@ -177,7 +177,7 @@
         "badge": "Machine Learning",
         "title": "Scoring d'incidents clients",
         "description": "Prédire le risque d'incident client à partir de données réelles : nettoyage, séparation entraînement/validation/test et modèles de classification avec scikit-learn.",
-        "edge": "🔗 Perspective Edge : la rigueur nécessaire pour qu'un modèle reste fiable une fois embarqué sur un robot.",
+        "edge": "Un modèle embarqué tourne souvent sur une carte à mémoire et calcul limités, sans repasser par les données d'entraînement une fois déployé : geler le split avant tout traitement et calibrer les probabilités plutôt que publier un score brut est ce qui permet de décider en temps réel, par exemple arrêter un bras robotisé ou déclencher une alerte capteur. L'analyse des erreurs par segment, qui a révélé les angles morts du modèle sur certains profils clients, est la même vigilance qu'il faudrait appliquer avant de faire confiance à un capteur sur le terrain. Des modèles simples comme la régression logistique ou la forêt aléatoire restent par ailleurs le choix le plus réaliste pour un système à calcul contraint.",
         "detail": {
           "problem": "Le support client découvre aujourd'hui les incidents après coup, sans moyen de prioriser les comptes à risque. L'objectif est de produire un score de risque d'incident à 30 jours pour décider quels clients contacter en priorité.",
           "steps": [
@@ -209,7 +209,7 @@
         "badge": "Vision par ordinateur",
         "title": "Contrôle qualité visuel",
         "description": "Classer automatiquement des pièces industrielles (conforme ou défaut) à partir d'images, avec OpenCV et scikit-learn.",
-        "edge": "🔗 Perspective Edge : le même principe qu'une caméra intelligente qui doit décider seule, en temps réel.",
+        "edge": "Une caméra intelligente embarquée sur une chaîne ou un robot doit décider seule, en quelques millisecondes, sans supervision humaine : repérer qu'une des deux caméras du jeu de données était deux fois plus sombre et plus bruitée que l'autre, puis normaliser et évaluer séparément par caméra, est le même réflexe qu'il faut avoir face à un capteur embarqué soumis à un éclairage variable. Les quatre descripteurs faits main et la régression logistique restent légers et explicables, à l'inverse d'un réseau de neurones profond gourmand en mémoire et en calcul, ce qui compte sur une carte embarquée. Mais une seule vue par pièce suffit rarement : un robot en conditions réelles devrait pouvoir croiser plusieurs angles pour ne pas rater un défaut situé hors champ.",
         "detail": {
           "problem": "Le contrôle qualité d'un joint torique repose sur la vérification visuelle d'un opérateur pour chaque pièce. L'objectif est de classer automatiquement chaque image en conforme ou en défaut, pour que l'opérateur ne vérifie plus que les cas douteux.",
           "steps": [
@@ -241,7 +241,7 @@
         "badge": "NLP",
         "title": "Classification de tickets clients",
         "description": "Prédire la catégorie d'un ticket de support à partir de son texte, après anonymisation des données personnelles, avec TF-IDF et régression logistique.",
-        "edge": "🔗 Perspective Edge : le compromis score / taille / vitesse qui se pose aussi pour un modèle de langage embarqué.",
+        "edge": "La classification de texte ne semble pas embarquée au premier regard, mais le compromis mesuré ici l'est bien : TF-IDF et régression logistique classent un ticket en 0,045 ms pour 0,1 Mo, contre 0,26 ms et 24 Mo pour des vecteurs spaCy moyennés et 17 ms et 471 Mo pour un sentence-transformer, sans que ces modèles plus lourds ne fassent mieux. C'est le même choix que celui d'un modèle de langage pour un microcontrôleur ou une caméra autonome : un modèle petit, explicable et exécutable sur CPU peut battre un modèle plus gourmand sans gagner en score. Anonymiser les données personnelles avant tout traitement est aussi la règle à suivre dès qu'un appareil embarqué manipule des données sensibles avant de les transmettre.",
         "detail": {
           "problem": "Le support de Véloce Services (fictif) reçoit des tickets par mail, chat et téléphone, aujourd'hui routés à la main vers la bonne équipe. L'objectif est de prédire la catégorie d'un ticket à partir de son texte, pour automatiser le routage et signaler les cas où le modèle hésite. Les messages contiennent des données personnelles dans les signatures : elles sont anonymisées avant tout traitement.",
           "steps": [
@@ -465,6 +465,7 @@
     "figuresLabel": "Résultats en image",
     "limitsLabel": "Limites",
     "edgeLabel": "Perspective embarqué & robotique",
+    "lightboxClose": "Fermer",
     "techLabel": "Technologies",
     "githubCta": "Voir le code sur GitHub →",
     "noGithub": "Code non public (projet de groupe pédagogique).",
