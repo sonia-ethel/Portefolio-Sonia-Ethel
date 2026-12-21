@@ -1791,6 +1791,7 @@ body.dark .btn-outline:hover {
   width: 100%;
   height: auto;
   display: block;
+  cursor: zoom-in;
 }
 
 .project-figure figcaption {
@@ -1798,6 +1799,47 @@ body.dark .btn-outline:hover {
   font-size: 0.85rem;
   color: #888;
   line-height: 1.6;
+}
+
+.lightbox-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 9990;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background-color: rgba(0, 0, 0, 0.9);
+  cursor: zoom-out;
+}
+
+.lightbox-overlay[hidden] {
+  display: none;
+}
+
+.lightbox-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  background-color: #fff;
+}
+
+.lightbox-close {
+  position: fixed;
+  top: 1.2rem;
+  right: 1.5rem;
+  width: 45px;
+  height: 45px;
+  border: none;
+  background-color: rgba(255, 255, 255, 0.1);
+  color: #fff;
+  font-size: 1.8rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.lightbox-close:hover {
+  background-color: rgba(255, 255, 255, 0.2);
 }
 
 .project-limits {

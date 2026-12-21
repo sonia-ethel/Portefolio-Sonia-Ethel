@@ -18,7 +18,7 @@
     "contact": "Contact"
   },
   "footer": {
-    "tagline": "AI & Big Data Student — ETNA 2026",
+    "tagline": "Artificial Intelligence student, focused on machine learning and robotics — ETNA 2026",
     "home": "Home",
     "about": "About",
     "portfolio": "Portfolio",
@@ -35,7 +35,7 @@
   "home": {
     "hero": {
       "subtitle": "Hi, I'm",
-      "description": "Computer Science Bachelor's student at ETNA, specialized in Artificial Intelligence and Big Data. I build data pipelines and machine learning models, from data cleaning through to evaluation.",
+      "description": "Computer Science Bachelor's student at ETNA, focused on machine learning and robotics. I build data pipelines and machine learning models, from data cleaning through to evaluation.",
       "cta": "View my projects"
     },
     "morph": [
@@ -157,7 +157,7 @@
     "aboutPreview": {
       "label": "About",
       "title": "Who am <em>I</em>?",
-      "description": "Computer Science Bachelor's student at ETNA, specialized in Artificial Intelligence and Big Data. I'm currently in a work-study program at AI Group, where I build pricing and reporting-automation tools. I also build my own machine learning pipelines, from raw data to evaluated model.",
+      "description": "Computer Science Bachelor's student at ETNA, focused on machine learning and robotics. I'm currently in a work-study program at AI Group, where I build pricing and reporting-automation tools. I also build my own machine learning pipelines, from raw data to evaluated model.",
       "cta": "Discover my journey"
     },
     "portfolioPreview": {
@@ -181,8 +181,8 @@
   "about": {
     "hero": {
       "label": "About",
-      "role": "AI & Big Data Student — ETNA",
-      "bio": "Computer Science Bachelor's student at ETNA, specialized in Artificial Intelligence and Big Data. I am currently in a work-study program at AI Group, where I develop cost-estimation and reporting-automation tools. My missions also include designing a conversational agent. Alongside this, I build my own machine learning pipelines (customer risk scoring, image classification for quality control), from raw data to evaluated model.",
+      "role": "Artificial Intelligence student, focused on machine learning and robotics — ETNA",
+      "bio": "Computer Science Bachelor's student at ETNA, focused on machine learning and robotics. I am currently in a work-study program at AI Group, where I develop cost-estimation and reporting-automation tools. My missions also include designing a conversational agent. Alongside this, I build my own machine learning pipelines — customer risk scoring, computer-vision quality control, NLP ticket classification — from raw data to evaluated model. I'm now working toward a master's degree connecting machine learning to embedded systems and robotics.",
       "cvButton": "Download my CV (PDF)"
     },
     "skills": {
@@ -286,7 +286,7 @@
         "badge": "Machine Learning",
         "title": "Client incident scoring",
         "description": "Predicting customer incident risk from real data: cleaning, train/validation/test split and classification models with scikit-learn.",
-        "edge": "🔗 Edge perspective: the rigor needed for a model to stay reliable once deployed on a robot.",
+        "edge": "An embedded model often runs on a board with limited memory and compute, and never sees its training data again once deployed: freezing the split before any processing and calibrating probabilities instead of shipping a raw score is what makes real-time decisions possible, like stopping a robotic arm or triggering a sensor alert. The segment-level error analysis, which revealed the model's blind spots on certain customer profiles, is the same vigilance needed before trusting a sensor in the field. Simpler models like logistic regression or random forest also remain the most realistic choice for compute-constrained systems.",
         "detail": {
           "problem": "Today, customer support discovers incidents after the fact, with no way to prioritize at-risk accounts. The goal is to produce a 30-day incident risk score to decide which customers to contact first.",
           "steps": [
@@ -318,7 +318,7 @@
         "badge": "Computer Vision",
         "title": "Visual quality control",
         "description": "Automatically classifying industrial parts (conforming or defective) from images, with OpenCV and scikit-learn.",
-        "edge": "🔗 Edge perspective: the same principle as a smart camera that must decide on its own, in real time.",
+        "edge": "A smart camera embedded on a production line or a robot has to decide on its own, within milliseconds, with no human in the loop: spotting that one of the two cameras in the dataset was twice as dark and noisy as the other, then normalizing and evaluating per camera, is the same reflex needed for an embedded sensor exposed to variable lighting. The four hand-crafted features and logistic regression stay lightweight and explainable, unlike a deep neural network that is heavy on memory and compute — something that matters on an embedded board. But a single view per part is rarely enough: a robot working under real conditions would need to combine several angles so a defect outside the frame doesn't go unnoticed.",
         "detail": {
           "problem": "Quality control of an O-ring relies on an operator visually checking every part. The goal is to automatically classify each image as conforming or defective, so that the operator only reviews doubtful cases.",
           "steps": [
@@ -350,7 +350,7 @@
         "badge": "NLP",
         "title": "Customer ticket classification",
         "description": "Predicting a support ticket's category from its text, after anonymizing personal data, with TF-IDF and logistic regression.",
-        "edge": "🔗 Edge perspective: the same score / size / speed trade-off that comes up for an embedded language model.",
+        "edge": "Text classification doesn't look embedded at first glance, but the trade-off measured here is: TF-IDF with logistic regression classifies a ticket in 0.045 ms for 0.1 MB, against 0.26 ms and 24 MB for averaged spaCy vectors and 17 ms and 471 MB for a sentence-transformer, with the heavier models scoring no better. It's the same choice as picking a language model for a microcontroller or an onboard camera: a small, explainable, CPU-only model can beat a heavier one without being more accurate. Anonymizing personal data before any processing is also the rule to follow whenever an embedded device handles sensitive data before sending it anywhere.",
         "detail": {
           "problem": "Veloce Services' support team (fictional) gets tickets by email, chat and phone, routed by hand to the right team today. The goal is to predict a ticket's category from its text, so routing can be automated and low-confidence cases flagged for a human. Messages carry personal data in their signatures, so it is anonymized before anything else touches the text.",
           "steps": [
@@ -574,6 +574,7 @@
     "figuresLabel": "Results in pictures",
     "limitsLabel": "Limitations",
     "edgeLabel": "Embedded & robotics perspective",
+    "lightboxClose": "Close",
     "techLabel": "Technologies",
     "githubCta": "View the code on GitHub →",
     "noGithub": "Code not public (educational group project).",

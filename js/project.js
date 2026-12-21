@@ -74,6 +74,36 @@ function clear(el) {
   while (el.firstChild) el.removeChild(el.firstChild);
 }
 
+// === LIGHTBOX (ouverture en grand des figures, utile sur mobile) ===
+function openLightbox(src, alt) {
+  const overlay = document.getElementById('lightboxOverlay');
+  const img = document.getElementById('lightboxImg');
+  if (!overlay || !img) return;
+  img.src = src;
+  img.alt = alt;
+  overlay.hidden = false;
+}
+
+function closeLightbox() {
+  const overlay = document.getElementById('lightboxOverlay');
+  const img = document.getElementById('lightboxImg');
+  if (!overlay) return;
+  overlay.hidden = true;
+  if (img) img.src = '';
+}
+
+document.getElementById('lightboxOverlay')?.addEventListener('click', closeLightbox);
+document.getElementById('lightboxClose')?.addEventListener('click', (event) => {
+  event.stopPropagation();
+  closeLightbox();
+});
+document.getElementById('lightboxImg')?.addEventListener('click', (event) => event.stopPropagation());
+document.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape') return;
+  const overlay = document.getElementById('lightboxOverlay');
+  if (overlay && !overlay.hidden) closeLightbox();
+});
+
 function renderProject(dict, lang, data) {
   const content = document.getElementById('projectContent');
   const notFound = document.getElementById('projectNotFound');
@@ -140,11 +170,20 @@ function renderProject(dict, lang, data) {
       const figure = document.createElement('figure');
       figure.className = 'project-figure';
       const img = document.createElement('img');
-      img.src = lang === 'en' ? fig.srcEn : fig.srcFr;
+      const src = lang === 'en' ? fig.srcEn : fig.srcFr;
+      img.src = src;
       img.loading = 'lazy';
+      img.tabIndex = 0;
+      img.setAttribute('role', 'button');
       const caption = document.createElement('figcaption');
       caption.textContent = getTranslation(dict, fig.captionKey) || '';
       img.alt = caption.textContent;
+      img.addEventListener('click', () => openLightbox(src, img.alt));
+      img.addEventListener('keydown', (event) => {
+        if (event.key !== 'Enter' && event.key !== ' ') return;
+        event.preventDefault();
+        openLightbox(src, img.alt);
+      });
       figure.appendChild(img);
       figure.appendChild(caption);
       figuresEl.appendChild(figure);
