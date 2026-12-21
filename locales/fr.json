@@ -83,6 +83,7 @@
       "items": [
         "🤖 Scoring client (Machine Learning)",
         "🔍 Contrôle qualité (Vision par ordinateur)",
+        "💬 Classification de tickets (NLP)",
         "🖥️ Virtualisation & conteneurs",
         "✅ Tests automatisés (Jest)",
         "⚙️ Réimplémentation de ls en C",
@@ -233,6 +234,38 @@
             "Biais caméra : la caméra 2 produit plus de fausses alertes (10 sur 49 images) mais ne rate aucun défaut.",
             "Les taches claires sont mal reconnues, le descripteur ne capte que les zones plus sombres que l'anneau.",
             "Validé hors ligne sur des images déjà prises, pas encore sur un flux caméra en direct."
+          ]
+        }
+      },
+      "nlp": {
+        "badge": "NLP",
+        "title": "Classification de tickets clients",
+        "description": "Prédire la catégorie d'un ticket de support à partir de son texte, après anonymisation des données personnelles, avec TF-IDF et régression logistique.",
+        "edge": "🔗 Perspective Edge : le compromis score / taille / vitesse qui se pose aussi pour un modèle de langage embarqué.",
+        "detail": {
+          "problem": "Le support de Véloce Services (fictif) reçoit des tickets par mail, chat et téléphone, aujourd'hui routés à la main vers la bonne équipe. L'objectif est de prédire la catégorie d'un ticket à partir de son texte, pour automatiser le routage et signaler les cas où le modèle hésite. Les messages contiennent des données personnelles dans les signatures : elles sont anonymisées avant tout traitement.",
+          "steps": [
+            "Anonymisation (spaCy + expressions régulières) : noms, emails, téléphones, matricules et adresses remplacés par des étiquettes constantes, avant tout nettoyage.",
+            "Nettoyage : retrait de 78 doublons exacts, normalisation de 26 écritures de catégories en 6 classes officielles.",
+            "Découpage stratifié 70/15/15 (graine 42), posé avant tout apprentissage de vocabulaire.",
+            "Comparaison de représentations (sac de mots, TF-IDF, vecteurs spaCy, sentence-transformers) à modèle et protocole constants.",
+            "Choix final : TF-IDF + régression logistique, le meilleur compromis score / taille / vitesse / explicabilité."
+          ],
+          "stats": {
+            "tickets": "Tickets étiquetés",
+            "f1": "F1 macro (test)",
+            "anon": "Messages avec données personnelles",
+            "lowconf": "Prédictions à confiance faible"
+          },
+          "figures": {
+            "f1": "F1 par catégorie sur le jeu de test (448 tickets) : facturation, la catégorie la plus rare, reste le point faible.",
+            "comparison": "TF-IDF contre deux modèles pré-entraînés : score, taille et temps par ticket, mesurés sur la validation."
+          },
+          "limits": [
+            "Les tickets sans contenu (relances, « ? ») ne sont pas classables par le texte seul.",
+            "Facturation, la catégorie la plus rare, a un rappel de 0,69 : une limite stable, pas un accident.",
+            "Une partie des erreurs vient d'étiquettes douteuses, pas du modèle : le score est en partie plafonné par les données.",
+            "16 % des 800 tickets de juin ont une confiance inférieure à 0,5 : à vérifier par un humain avant tout routage automatique."
           ]
         }
       },
@@ -431,6 +464,7 @@
     "statsLabel": "Chiffres clés",
     "figuresLabel": "Résultats en image",
     "limitsLabel": "Limites",
+    "edgeLabel": "Perspective embarqué & robotique",
     "techLabel": "Technologies",
     "githubCta": "Voir le code sur GitHub →",
     "noGithub": "Code non public (projet de groupe pédagogique).",

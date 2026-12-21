@@ -168,6 +168,7 @@
       "items": [
         "🤖 Client scoring (Machine Learning)",
         "🔍 Quality control (Computer Vision)",
+        "💬 Ticket classification (NLP)",
         "🖥️ Virtualization & containers",
         "✅ Automated tests (Jest)",
         "⚙️ Reimplementation of ls in C",
@@ -342,6 +343,38 @@
             "Camera bias: camera 2 produces more false alarms (10 out of 49 images) but misses no defect.",
             "Light stains are poorly recognized: the feature only captures areas darker than the ring.",
             "Validated offline on previously captured images, not yet on a live camera feed."
+          ]
+        }
+      },
+      "nlp": {
+        "badge": "NLP",
+        "title": "Customer ticket classification",
+        "description": "Predicting a support ticket's category from its text, after anonymizing personal data, with TF-IDF and logistic regression.",
+        "edge": "🔗 Edge perspective: the same score / size / speed trade-off that comes up for an embedded language model.",
+        "detail": {
+          "problem": "Veloce Services' support team (fictional) gets tickets by email, chat and phone, routed by hand to the right team today. The goal is to predict a ticket's category from its text, so routing can be automated and low-confidence cases flagged for a human. Messages carry personal data in their signatures, so it is anonymized before anything else touches the text.",
+          "steps": [
+            "Anonymization (spaCy + regular expressions): names, emails, phone numbers, badge numbers and addresses replaced with constant tags, before any cleaning.",
+            "Cleaning: removal of 78 exact duplicates, normalization of 26 category spellings into 6 official classes.",
+            "Stratified 70/15/15 split (seed 42), fixed before any vocabulary or vectorizer is learned.",
+            "Comparison of representations (bag of words, TF-IDF, spaCy vectors, sentence-transformers) with the same model and protocol.",
+            "Final choice: TF-IDF plus logistic regression, the best trade-off between score, size, speed and explainability."
+          ],
+          "stats": {
+            "tickets": "Labeled tickets",
+            "f1": "F1 macro (test)",
+            "anon": "Messages with personal data",
+            "lowconf": "Low-confidence predictions"
+          },
+          "figures": {
+            "f1": "F1 by category on the test set (448 tickets): billing, the rarest category, stays the weak point.",
+            "comparison": "TF-IDF versus two pretrained models: score, size and time per ticket, measured on validation."
+          },
+          "limits": [
+            "Content-free tickets (follow-ups, '?') cannot be classified from text alone.",
+            "Billing, the rarest category, has a recall of 0.69: a stable limit, not an accident.",
+            "Part of the errors come from questionable labels, not the model: the score is partly capped by the data.",
+            "16% of June's 800 tickets score below 0.5 confidence: to be checked by a human before any automatic routing."
           ]
         }
       },
@@ -540,6 +573,7 @@
     "statsLabel": "Key figures",
     "figuresLabel": "Results in pictures",
     "limitsLabel": "Limitations",
+    "edgeLabel": "Embedded & robotics perspective",
     "techLabel": "Technologies",
     "githubCta": "View the code on GitHub →",
     "noGithub": "Code not public (educational group project).",
