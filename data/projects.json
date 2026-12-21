@@ -56,6 +56,33 @@
       ]
     },
     {
+      "slug": "nlp",
+      "icon": "💬",
+      "color": "#ec4899",
+      "github": "https://github.com/sonia-ethel/AIL-NLP3-Traitement-de-Texte",
+      "tech": ["Python", "pandas", "scikit-learn", "spaCy", "sentence-transformers", "Jupyter Notebook"],
+      "stats": [
+        { "valueFr": "3 060", "valueEn": "3,060", "labelKey": "portfolio.projects.nlp.detail.stats.tickets" },
+        { "valueFr": "0,904", "valueEn": "0.904", "labelKey": "portfolio.projects.nlp.detail.stats.f1" },
+        { "valueFr": "41 %", "valueEn": "41%", "labelKey": "portfolio.projects.nlp.detail.stats.anon" },
+        { "valueFr": "16 %", "valueEn": "16%", "labelKey": "portfolio.projects.nlp.detail.stats.lowconf" }
+      ],
+      "figures": [
+        {
+          "srcFr": "assets/projects/nlp/f1-by-category-fr.svg",
+          "srcEn": "assets/projects/nlp/f1-by-category-en.svg",
+          "type": "svg",
+          "captionKey": "portfolio.projects.nlp.detail.figures.f1"
+        },
+        {
+          "srcFr": "assets/projects/nlp/approach-comparison-fr.svg",
+          "srcEn": "assets/projects/nlp/approach-comparison-en.svg",
+          "type": "svg",
+          "captionKey": "portfolio.projects.nlp.detail.figures.comparison"
+        }
+      ]
+    },
+    {
       "slug": "vrt",
       "icon": "🖥️",
       "color": "#6366f1",

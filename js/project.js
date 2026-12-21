@@ -161,6 +161,15 @@ function renderProject(dict, lang, data) {
     limitsEl.appendChild(li);
   });
 
+  const edgeSection = document.getElementById('projectEdgeSection');
+  const edgeEl = document.getElementById('projectEdge');
+  if (i18nProj.edge) {
+    edgeSection.hidden = false;
+    edgeEl.textContent = i18nProj.edge;
+  } else {
+    edgeSection.hidden = true;
+  }
+
   const techEl = document.getElementById('projectTech');
   clear(techEl);
   (dataProj.tech || []).forEach((tech) => {

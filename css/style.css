@@ -1809,6 +1809,13 @@ body.dark .btn-outline:hover {
   line-height: 1.7;
 }
 
+.project-edge {
+  color: var(--project-color, #b5935a);
+  font-size: 1rem;
+  font-style: italic;
+  line-height: 1.8;
+}
+
 .project-tech {
   display: flex;
   flex-wrap: wrap;

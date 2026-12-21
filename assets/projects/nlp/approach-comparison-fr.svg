@@ -1,0 +1,46 @@
+<svg viewBox="0 0 750 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="compTitle">
+<title id="compTitle">TF-IDF contre deux modèles pré-entraînés (validation)</title>
+<text x="375.0" y="32" text-anchor="middle" font-family="Inter, sans-serif" font-size="22" font-weight="600" fill="#1a1a1a">TF-IDF contre deux modèles pré-entraînés (validation)</text>
+
+<text x="40" y="66" font-family="Inter, sans-serif" font-size="17" font-weight="600" fill="#1a1a1a">F1 macro</text>
+<text x="240" y="102.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">TF-IDF + rég. logistique</text>
+<rect x="250" y="83" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="83" width="369.6" height="22" fill="#ec4899"/>
+<text x="680" y="102.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0,880</text>
+<text x="240" y="144.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Vecteurs spaCy</text>
+<rect x="250" y="125" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="125" width="350.3" height="22" fill="#64748b"/>
+<text x="680" y="144.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0,834</text>
+<text x="240" y="186.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Sentence-transformers</text>
+<rect x="250" y="167" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="167" width="321.3" height="22" fill="#f59e0b"/>
+<text x="680" y="186.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0,765</text>
+
+<text x="40" y="219" font-family="Inter, sans-serif" font-size="17" font-weight="600" fill="#1a1a1a">Taille du modèle</text>
+<text x="240" y="255.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">TF-IDF + rég. logistique</text>
+<rect x="250" y="236" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="236" width="4" height="22" fill="#ec4899"/>
+<text x="680" y="255.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0,1 Mo</text>
+<text x="240" y="297.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Vecteurs spaCy</text>
+<rect x="250" y="278" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="278" width="21.4" height="22" fill="#64748b"/>
+<text x="680" y="297.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">24 Mo</text>
+<text x="240" y="339.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Sentence-transformers</text>
+<rect x="250" y="320" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="320" width="420.0" height="22" fill="#f59e0b"/>
+<text x="680" y="339.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">471 Mo</text>
+
+<text x="40" y="372" font-family="Inter, sans-serif" font-size="17" font-weight="600" fill="#1a1a1a">Temps par ticket</text>
+<text x="240" y="408.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">TF-IDF + rég. logistique</text>
+<rect x="250" y="389" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="389" width="4" height="22" fill="#ec4899"/>
+<text x="680" y="408.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0,045 ms</text>
+<text x="240" y="450.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Vecteurs spaCy</text>
+<rect x="250" y="431" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="431" width="6.4" height="22" fill="#64748b"/>
+<text x="680" y="450.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">0,26 ms</text>
+<text x="240" y="492.0" text-anchor="end" font-family="Inter, sans-serif" font-size="16" fill="#1a1a1a">Sentence-transformers</text>
+<rect x="250" y="473" width="420" height="22" fill="#e5e5e5"/>
+<rect x="250" y="473" width="420.0" height="22" fill="#f59e0b"/>
+<text x="680" y="492.0" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#1a1a1a">17 ms</text>
+</svg>
