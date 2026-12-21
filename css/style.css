@@ -1897,6 +1897,10 @@ body.dark .project-no-github {
   color: #fff;
 }
 
+.project-nav-arrow[hidden] {
+  display: none;
+}
+
 .project-nav-prev {
   left: 1.5rem;
 }
@@ -1917,18 +1921,22 @@ body.dark .project-nav-arrow:hover {
 }
 
 @media (max-width: 768px) {
+  /* En dessous de 768px, le contenu occupe toute la largeur : des flèches en
+     position fixe se retrouveraient forcément au-dessus du texte en cours de
+     lecture. On les sort du flottant et on les place dans le flux, juste
+     après le lien de retour. */
+  .project-nav-mobile {
+    display: flex;
+    justify-content: space-between;
+    margin: 1.2rem 0;
+  }
+
   .project-nav-arrow {
+    position: static;
+    transform: none;
     width: 36px;
     height: 36px;
     font-size: 0.95rem;
-  }
-
-  .project-nav-prev {
-    left: 0.5rem;
-  }
-
-  .project-nav-next {
-    right: 0.5rem;
   }
 }
 

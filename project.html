@@ -11,8 +11,6 @@
 <body>
   <div class="cursor-dot" id="cursorDot"></div>
   <div class="cursor-outline" id="cursorOutline"></div>
-  <a href="#" class="project-nav-arrow project-nav-prev" id="projectPrevBtn" data-i18n-attr="aria-label:project.prevAria" aria-label="Projet précédent" hidden>&#8592;</a>
-  <a href="#" class="project-nav-arrow project-nav-next" id="projectNextBtn" data-i18n-attr="aria-label:project.nextAria" aria-label="Projet suivant" hidden>&#8594;</a>
   <header>
     <nav>
       <div class="nav-logo">
@@ -52,6 +50,11 @@
   <main>
     <section class="project-detail">
       <a href="portfolio.html" class="project-back" data-i18n="project.back">← Retour au portfolio</a>
+
+      <div class="project-nav-mobile">
+        <a href="#" class="project-nav-arrow project-nav-prev" id="projectPrevBtn" data-i18n-attr="aria-label:project.prevAria" aria-label="Projet précédent" hidden>&#8592;</a>
+        <a href="#" class="project-nav-arrow project-nav-next" id="projectNextBtn" data-i18n-attr="aria-label:project.nextAria" aria-label="Projet suivant" hidden>&#8594;</a>
+      </div>
 
       <div id="projectNotFound" class="project-not-found" hidden>
         <p data-i18n="project.notFound">Projet introuvable.</p>
