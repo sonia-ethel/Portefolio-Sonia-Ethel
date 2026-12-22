@@ -210,9 +210,9 @@
         "columnTitle": "🎓 Education",
         "items": [
           {
-            "date": "March 2026 — present",
+            "date": "March 2026 to June 2027 (expected)",
             "title": "Computer Science Bachelor's — ETNA",
-            "description": "Artificial Intelligence specialization. Python, Vue.js, React, Angular, Docker."
+            "description": "Artificial Intelligence track: machine learning, computer vision, natural language processing."
           },
           {
             "date": "March 2024 — January 2026",
@@ -229,6 +229,11 @@
       "experience": {
         "columnTitle": "💼 Experience",
         "items": [
+          {
+            "date": "Since May 2026",
+            "title": "Software Engineer (work-study) — AI Group, Vélizy-Villacoublay",
+            "description": "Developing an internal application that brings together the company's tools, including a new cost-estimation tool. Automated the monthly reporting: from 2 days of work to 15 minutes. Developing an AI conversational agent integrated into the application (in progress)."
+          },
           {
             "date": "October 2024 - October 2025",
             "title": "Multi-skilled team member — Burger King Angers",

@@ -119,9 +119,9 @@
         "columnTitle": "🎓 Formations",
         "items": [
           {
-            "date": "Mars 2026 — aujourd'hui",
+            "date": "Mars 2026 à juin 2027 (diplôme attendu)",
             "title": "Bachelor Informatique — ETNA",
-            "description": "Spécialisation Intelligence Artificielle. Python, Vue.js, React, Angular, Docker."
+            "description": "Spécialisation intelligence artificielle : machine learning, vision par ordinateur, traitement du langage."
           },
           {
             "date": "Mars 2024 — Janvier 2026",
@@ -138,6 +138,11 @@
       "experience": {
         "columnTitle": "💼 Expériences",
         "items": [
+          {
+            "date": "Depuis mai 2026",
+            "title": "Ingénieure logiciel en alternance — AI Group, Vélizy-Villacoublay",
+            "description": "Développement d'une application interne qui centralise les outils de l'entreprise, dont un nouvel outil de chiffrage. Automatisation du reporting mensuel : de 2 jours de travail à 15 minutes. Développement d'un agent conversationnel IA intégré à l'application (en cours)."
+          },
           {
             "date": "Octobre 2024 - Octobre 2025",
             "title": "Équipière polyvalente — Burger King Angers",
